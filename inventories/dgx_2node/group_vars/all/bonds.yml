@@ -1,5 +1,0 @@
----
-leafComputeISL:
-  bridge_access: 10
-  extras:
-    - "alias leaf compute ISL"

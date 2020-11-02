@@ -1,6 +1,5 @@
 ---
 fabric_name: dgx_2node
-bgp_asn_prefix: 651
 mlag_sysmac_prefix: 44:38:39:BE:EF
 ptm:
   topology: "../inventories/" + fabric_name + "topology.dot"

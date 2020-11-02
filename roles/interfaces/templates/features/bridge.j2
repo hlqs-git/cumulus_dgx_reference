@@ -4,6 +4,24 @@
 ###############
 {{ bridge | default() | to_nice_yaml | comment(prefix='# bridge:', postfix='') -}}
 {% endif %}
+{% if bridge.interfacs is defined %}
+{%   for interface in bridge.interfaces %}
+auto {{ interface.name }}
+iface {{ interface.name }}
+{%   if interface.profile.bridge_access is defined %}
+    bridge-access {{ interface.profile.bridge_access }}
+{%   endif %}
+{%   if interface.profile.bridge_vids is defined %}
+    bridge-vids {{ interface.profile.bridge_vids|join(' ') }}
+{%   endif %}
+{%   if interface.profile.bridge_pvid is defined %}
+    bridge-pvid {{ interface.profile.bridge_pvid }}
+{%   endif %}
+{%   for extra in interface.profile.extras|default() %}
+    {{ extra }}
+{%   endfor %}
+{%   endfor %}
+{% endif %}
 auto bridge
 iface bridge
 {% if bridge.interfaces is defined %}
@@ -17,10 +35,6 @@ iface bridge
 {% if mlag is defined %}
     bridge-ports peerlink
     bridge-ports {% for mlag_bond in mlag.bonds %}{{ mlag_bond.name }} {% endfor %}
-{% endif %}
-
-{% if vnis is defined %}
-    bridge-ports {% for vni in vnis %}{{ vni.name }} {% endfor %}
 {% endif %}
 
     bridge-vids {% for vid in bridge.vids %}{{ vid }} {% endfor %} 
