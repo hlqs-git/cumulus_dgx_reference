@@ -1,0 +1,140 @@
+auto lo
+iface lo inet loopback
+    address 10.0.0.23/32
+
+auto swp1
+iface swp1
+    bridge-access 13
+
+auto swp2
+iface swp2
+    bridge-access 13
+
+auto swp3
+iface swp3
+    bridge-access 13
+
+auto swp4
+iface swp4
+    bridge-access 13
+
+auto swp5
+iface swp5
+    bridge-access 13
+
+auto swp6
+iface swp6
+    bridge-access 13
+
+auto swp7
+iface swp7
+    bridge-access 13
+
+auto swp8
+iface swp8
+    bridge-access 13
+
+auto swp9
+iface swp9
+    bridge-access 13
+
+auto swp10
+iface swp10
+    bridge-access 13
+
+auto swp11
+iface swp11
+    bridge-access 13
+
+auto swp12
+iface swp12
+    bridge-access 13
+
+auto swp13
+iface swp13
+    bridge-access 13
+
+auto swp14
+iface swp14
+    bridge-access 13
+
+auto swp15
+iface swp15
+    bridge-access 13
+
+auto swp16
+iface swp16
+    bridge-access 13
+
+auto swp17
+iface swp17
+
+auto swp18
+iface swp18
+
+auto swp19
+iface swp19
+
+auto swp20
+iface swp20
+
+auto swp21
+iface swp21
+
+auto swp22
+iface swp22
+
+auto swp23
+iface swp23
+
+auto swp24
+iface swp24
+
+auto swp25
+iface swp25
+
+auto swp26
+iface swp26
+
+auto swp27
+iface swp27
+
+auto swp28
+iface swp28
+
+auto swp29
+iface swp29
+
+auto swp30
+iface swp30
+
+auto swp31
+iface swp31
+
+auto swp32
+iface swp32
+
+auto bridge
+iface bridge
+    bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 swp9 swp10 swp11 swp12 swp13 swp14 swp15 swp16
+    bridge-vids 13
+    bridge-vlan-aware yes
+
+auto mgmt
+iface mgmt
+    vrf-table auto
+    address 127.0.0.1/8
+
+auto eth0
+iface eth0 inet dhcp
+    vrf mgmt
+    post-up sysctl -w net.ipv6.conf.eth0.accept_ra=2
+
+source /etc/network/interfaces.d/*.cfg
+
+auto vlan13
+iface vlan13
+    address 10.0.13.1/24
+    vlan-id 13
+    vlan-raw-device bridge
+
