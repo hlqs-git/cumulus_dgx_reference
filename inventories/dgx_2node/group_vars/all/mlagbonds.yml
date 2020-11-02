@@ -1,0 +1,5 @@
+---
+storageBondProfileA:
+  bridge_access: 21
+storageBondProfileB:
+  bridge_access: 22

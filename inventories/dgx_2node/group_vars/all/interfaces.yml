@@ -1,0 +1,5 @@
+---
+leafCompute:
+  bridge_access: 10
+  extras:
+    - "alias leaf to dgx compute"

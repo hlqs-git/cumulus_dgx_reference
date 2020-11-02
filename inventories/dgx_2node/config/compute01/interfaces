@@ -1,0 +1,76 @@
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet dhcp
+    post-up sysctl -w net.ipv6.conf.eth0.accept_ra=2
+
+auto eth1
+iface eth1
+    address 10.0.10.11/24
+
+auto eth2
+iface eth2
+    address 10.0.10.12/24
+
+auto eth3
+iface eth3
+    address 10.0.10.13/24
+
+auto eth4
+iface eth4
+    address 10.0.10.14/24
+
+auto eth5
+iface eth5
+    address 10.0.10.15/24
+
+auto eth6
+iface eth6
+    address 10.0.10.16/24
+
+auto eth7
+iface eth7
+    address 10.0.10.17/24
+
+auto eth8
+iface eth8
+    address 10.0.10.18/24
+
+auto eth9
+iface eth9
+    link-speed 1000
+    link-duplex full
+
+auto eth10
+iface eth10
+    link-speed 1000
+    link-duplex full
+
+auto eth11
+iface eth11
+    link-speed 1000
+    link-duplex full
+
+auto eth12
+iface eth12
+    link-speed 1000
+    link-duplex full
+
+auto uplink1
+iface uplink1
+    address 10.0.21.11/24
+    bond-slaves eth9 eth10
+    bond-mode 802.3ad
+    bond-miimon 100
+    bond-min-links 1
+
+auto uplink2
+iface uplink2
+    address 10.0.22.11/24
+    bond-slaves eth11 eth12
+    bond-mode 802.3ad
+    bond-miimon 100
+    bond-min-links 1
+
+source /etc/network/interfaces.d/*.cfg

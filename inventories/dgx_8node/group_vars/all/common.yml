@@ -1,0 +1,4 @@
+---
+fabric_name: dgx_8node
+bgp_asn_prefix: 651
+mlag_sysmac_prefix: 44:38:39:BE:EF
