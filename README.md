@@ -2,7 +2,7 @@
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-83389B.svg)](https://opensource.org/licenses/Apache-2.0)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
-[![Slack Status](https://img.shields.io/badge/Slack-2800+-F1446F)](https://slack.cumulusnetworks.com)
+[![Slack Status](https://img.shields.io/badge/Slack-3400+-F1446F)](https://slack.cumulusnetworks.com)
 [![Code of Conduct](https://img.shields.io/badge/Contributing-Code%20of%20Conduct-1EB5BD)](https://docs.cumulusnetworks.com/contributor-guide/#contributor-covenant-code-of-conduct)
 
 <img src="https://www.ansible.com/hubfs/2016_Images/Assets/Ansible-Mark-Large-RGB-BlackOutline.png" height="150" title="Ansible" align="right" /> 
@@ -11,6 +11,6 @@
 The following repository provides reference configurations for Cumulus Linux to be used for compute and storage networks for AI workloads on [NVIDIA DGX systems](https://www.nvidia.com/en-us/data-center/dgx-systems/).
 
 ## Topologies
-[DGX 2 Node Topology](inventories/dgx_2node/)
-[DGX 4 Node Topology](inventories/dgx_4node/)
-[DGX 8 Node Topology](inventories/dgx_8node/)
+[DGX 2 Node Topology](inventories/dgx_2node/)  
+[DGX 4 Node Topology](inventories/dgx_4node/)  
+[DGX 8 Node Topology](inventories/dgx_8node/)  
