@@ -3,35 +3,35 @@ iface lo inet loopback
 
 auto swp1
 iface swp1
-    bridge-access 10
+    bridge-access 11
 
 auto swp2
 iface swp2
-    bridge-access 10
+    bridge-access 11
 
 auto swp3
 iface swp3
-    bridge-access 10
+    bridge-access 11
 
 auto swp4
 iface swp4
-    bridge-access 10
+    bridge-access 11
 
 auto swp5
 iface swp5
-    bridge-access 10
+    bridge-access 11
 
 auto swp6
 iface swp6
-    bridge-access 10
+    bridge-access 11
 
 auto swp7
 iface swp7
-    bridge-access 10
+    bridge-access 11
 
 auto swp8
 iface swp8
-    bridge-access 10
+    bridge-access 11
 
 auto swp11
 iface swp11
@@ -90,7 +90,7 @@ iface swp32
 auto bridge
 iface bridge
     bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 compute-isl peerlink compute01-1 compute02-1 compute01-2 compute02-2 storage01 storage02
-    bridge-vids 10 21-22
+    bridge-vids 11 21-22
     bridge-vlan-aware yes
 
 auto compute01-1
@@ -120,7 +120,7 @@ iface compute02-2
 auto compute-isl
 iface compute-isl
     bond-slaves swp25 swp26 swp27 swp28 swp29 swp30 swp31 swp32
-    bridge-access 10
+    bridge-access 11
 
 auto mgmt
 iface mgmt
