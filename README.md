@@ -8,7 +8,7 @@
 <img src="https://www.ansible.com/hubfs/2016_Images/Assets/Ansible-Mark-Large-RGB-BlackOutline.png" height="150" title="Ansible" align="right" /> 
 <img src="https://gitlab.com/cumulus-consulting/goldenturtle/cldemo2/-/raw/master/documentation/images/cumulus-logo.svg" height="150" title="Cumulus Networks" align="right" /> 
 
-The following repository provides reference configurations for Cumulus Linux to be used for compute and storage networks for AI workloads on ![NVIDIA DGX systems](https://www.nvidia.com/en-us/data-center/dgx-systems/).
+The following repository provides reference configurations for Cumulus Linux to be used for compute and storage networks for AI workloads on [NVIDIA DGX systems](https://www.nvidia.com/en-us/data-center/dgx-systems/).
 
 - [Topologies](#topologies)
   * [DGX 2 Node](#dgx-2-node-topology)
