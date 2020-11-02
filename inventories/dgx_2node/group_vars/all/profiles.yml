@@ -1,7 +1,0 @@
----
-computeProfile:
-  bridge_access: 11
-storageProfileA:
-  bridge_access: 21
-storageProfileB:
-  bridge_access: 22

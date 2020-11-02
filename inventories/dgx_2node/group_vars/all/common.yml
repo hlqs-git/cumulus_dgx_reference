@@ -2,4 +2,4 @@
 fabric_name: dgx_2node
 mlag_sysmac_prefix: 44:38:39:BE:EF
 ptm:
-  topology: "../inventories/" + fabric_name + "topology.dot"
+  topology: "../inventories/{{ fabric_name }}/topology.dot"

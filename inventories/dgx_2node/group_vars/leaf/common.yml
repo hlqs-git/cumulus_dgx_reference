@@ -1,16 +1,23 @@
 ---
 bonds:
-  - { name: compute_isl, ports: [swp25, swp26, swp27, swp28, swp29, swp30, swp31, swp32], profile: "{{ leafCompute }}" }
+  - { name: compute_isl, ports: [swp25, swp26, swp27, swp28, swp29, swp30, swp31, swp32], profile: "{{ computeProfile }}" }
 bridge:
   interfaces:
-    - { name: swp1, profile: "{{ leafCompute }}" }
-    - { name: swp2, profile: "{{ leafCompute }}" }
-    - { name: swp3, profile: "{{ leafCompute }}" }
-    - { name: swp4, profile: "{{ leafCompute }}" }
-    - { name: swp5, profile: "{{ leafCompute }}" }
-    - { name: swp6, profile: "{{ leafCompute }}" }
-    - { name: swp7, profile: "{{ leafCompute }}" }
-    - { name: swp8, profile: "{{ leafCompute }}" }
+    - { name: swp1, profile: "{{ computeProfile }}" }
+    - { name: swp2, profile: "{{ computeProfile }}" }
+    - { name: swp3, profile: "{{ computeProfile }}" }
+    - { name: swp4, profile: "{{ computeProfile }}" }
+    - { name: swp5, profile: "{{ computeProfile }}" }
+    - { name: swp6, profile: "{{ computeProfile }}" }
+    - { name: swp7, profile: "{{ computeProfile }}" }
+    - { name: swp8, profile: "{{ computeProfile }}" }
+  vids: [11, 21, 22]
 vlans:
-  compute: [11]
-  storage: [21, 22]
+  compute:
+    - name: compute_vlan11
+      id: 11
+  storage:
+    - name: storage_vlan21
+      id: 21
+    - name: storage_vlan22
+      id: 22

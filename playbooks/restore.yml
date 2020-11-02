@@ -1,0 +1,20 @@
+---
+- hosts: leaf spine
+  become: true
+  gather_facts: false
+  tasks:
+  - name: Restore interfaces
+    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces dest=/etc/network/interfaces
+
+  - name: Restore daemons
+    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/daemons dest=/etc/frr/daemons
+
+  - name: Restore frr
+    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/frr.conf dest=/etc/frr/frr.conf
+
+- hosts: host
+  become: true
+  gather_facts: false
+  tasks:
+  - name: Restore interfaces
+    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces dest=/etc/network/interfaces

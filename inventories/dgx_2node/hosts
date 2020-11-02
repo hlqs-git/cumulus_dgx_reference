@@ -1,3 +1,5 @@
+[spine]
+
 [leaf]
 leaf01
 leaf02
@@ -11,6 +13,7 @@ storage01
 storage02
 
 [cumulus:children]
+spine
 leaf
 
 [cumulus:vars]

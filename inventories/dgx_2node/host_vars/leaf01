@@ -1,15 +1,13 @@
 loopback:
-  ips:
-    - "10.10.10.1/32"
-mlag:
-  sysmac: "{{ mlag_sysmac_prefix }}:01"
-  priority: primary
-  peerlinks: [ swp19, swp20, swp21, swp22 ]
-  backup: "10.10.10.2"
-  bonds:
-    - { name: storage01, ports: [swp15], id : 15, profile: "{{ storageProfileA }}" }
-    - { name: storage02, ports: [swp16], id : 16, profile: "{{ storageProfileB }}" }
-    - { name: compute01_1, ports: [swp11], id : 11, profile: "{{ storageProfileA }}" }
-    - { name: compute02_1, ports: [swp12], id : 12, profile: "{{ storageProfileB }}" }
-    - { name: compute01_2, ports: [swp13], id : 13, profile: "{{ storageProfileA }}" }
-    - { name: compute02_2, ports: [swp14], id : 14, profile: "{{ storageProfileB }}" }
+  ip: "10.10.10.1/32"
+compute:
+  interfaces: [swp1, swp2, swp3, swp4, swp5, swp6, swp7, swp8]
+  vlan: 11
+  subnet: "10.0.11.0/24"
+storage:
+  interfaces: [swp15, swp16]
+  vlans:
+    - id: 21
+      subnet: "10.0.21.0/24"
+    - id: 22
+      subnet: "10.0.22.0/24"

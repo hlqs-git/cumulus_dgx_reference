@@ -1,16 +1,48 @@
 {{ ansible_managed }}
-{% include './features/loopback.j2' %}
-{% include './features/mgmt.j2' %}
-{% if bridge is defined %}
-{%   include './features/bridge.j2' %}
+###############
+# Loopback
+###############
+auto lo
+iface lo inet loopback
+    address {{ loopback.ip }}
+
+###############
+# Management
+###############
+auto mgmt
+iface mgmt
+    vrf-table auto
+    address 127.0.0.1/8
+
+auto eth0
+iface eth0 inet dhcp
+    vrf mgmt
+
+###############
+# Compute
+###############
+{% for interface in compute.interfaces %}
+auto {{ interface }}
+iface {{ interface }}
+    bridge-access {{ compute.vlan }}
+
+{% endfor %}
+
+###############
+# Bridge
+###############
+auto bridge
+iface bridge
+{% if compute is defined %}
+    bridge-ports {{ compute.interfaces|join(' ') }}
+    bridge-vids {{ compute.vlan }}
 {% endif %}
-{% if vlans is defined %}
-{%   include './features/vlans.j2' %}
+{% if storage is defined %}
+    bridge-ports peerlink {{ storage.interfaces|join(' ') }}
+    bridge-vids {{ storage.vlans|join(' ') }}
 {% endif %}
-{% if bonds is defined %}
-{%   include './features/bonds.j2' %}
-{% endif %}
-{% if mlag is defined %}
-{%   include './features/mlag.j2' %}
-{%   include './features/mlagbonds.j2' %}
-{% endif %}
+    bridge-vlan-aware yes
+
+###############
+# VLANs
+###############

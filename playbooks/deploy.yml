@@ -1,14 +1,9 @@
 ---
-- hosts: spine leaf border
+- hosts: spine leaf
   become: yes
   roles:
     - { role: hostname, tags: ['hostname'] }
-    - { role: motd, tags: ['motd'] }
-    - { role: dns, tags: ['dns'] }
-    - { role: ssh, tags: ['ssh'] }
-    - { role: ptm, tags: ['ptm'] }
     - { role: interfaces, tags: ['interfaces'] }
-    - { role: frr, tags: ['frr'] }
     - { role: backup, tags: ['backup'] }
 
 - hosts: host
