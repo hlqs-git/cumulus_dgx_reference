@@ -8,7 +8,7 @@
 		.st1 {stroke:#ff5050;stroke-width:3}
 		.st2 {stroke:#4672c4;stroke-width:3}
 		.st3 {fill:none;stroke:none;stroke-width:0.25}
-		.st4 {fill:#4672c4;font-family:Calibri;font-size:1.00001em}
+		.st4 {fill:#000000;font-family:Calibri;font-size:1.00001em}
 		.st5 {stroke:#ff5050;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
 		.st6 {stroke:#4672c4;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
 		.st7 {fill:none;stroke:#0070c0;stroke-width:1}
