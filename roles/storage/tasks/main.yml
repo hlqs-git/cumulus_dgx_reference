@@ -15,8 +15,8 @@
 
 - name: Copy lldp configuration
   copy:
-    src: port_info.conf
-    dest: /etc/lldpd.d/port_info.conf
+    src: portidsubtype.conf
+    dest: /etc/lldpd.d/portidsubtype.conf
   notify: restart lldpd
 
 - name: Push interfaces config to servers
