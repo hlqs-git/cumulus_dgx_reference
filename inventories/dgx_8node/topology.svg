@@ -3829,24 +3829,24 @@
 		</g>
 		<g id="shape1271-412" transform="translate(36,-480.261)">
 			<title>Sheet.1271</title>
-			<desc>spine01</desc>
+			<desc>gpu-spine01</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="25.9" y="603.73" class="st4">spine01</text>		</g>
+			<text x="14.94" y="603.73" class="st4">gpu-spine01</text>		</g>
 		<g id="shape1272-415" transform="translate(139.5,-480.261)">
 			<title>Sheet.1272</title>
-			<desc>spine02</desc>
+			<desc>gpu-spine02</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="25.9" y="603.73" class="st4">spine02</text>		</g>
+			<text x="14.94" y="603.73" class="st4">gpu-spine02</text>		</g>
 		<g id="shape1273-418" transform="translate(243,-480.261)">
 			<title>Sheet.1273</title>
-			<desc>spine03</desc>
+			<desc>gpu-spine03</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="25.9" y="603.73" class="st4">spine03</text>		</g>
+			<text x="14.94" y="603.73" class="st4">gpu-spine03</text>		</g>
 		<g id="shape1274-421" transform="translate(346.5,-480.261)">
 			<title>Sheet.1274</title>
-			<desc>spine04</desc>
+			<desc>gpu-spine04</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="25.9" y="603.73" class="st4">spine04</text>		</g>
+			<text x="14.94" y="603.73" class="st4">gpu-spine04</text>		</g>
 		<g id="shape1275-424" transform="translate(562.5,-480.261)">
 			<title>Sheet.1275</title>
 			<desc>storage01</desc>
@@ -3859,73 +3859,73 @@
 			<text x="20.62" y="603.73" class="st4">storage02</text>		</g>
 		<g id="shape1277-430" transform="translate(36,-108)">
 			<title>Sheet.1277</title>
-			<desc>storage01</desc>
+			<desc>compute01</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage01</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute01</text>		</g>
 		<g id="shape1278-433" transform="translate(126,-108)">
 			<title>Sheet.1278</title>
-			<desc>storage02</desc>
+			<desc>compute02</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage02</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute02</text>		</g>
 		<g id="shape1279-436" transform="translate(216,-108)">
 			<title>Sheet.1279</title>
-			<desc>storage03</desc>
+			<desc>compute03</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage03</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute03</text>		</g>
 		<g id="shape1280-439" transform="translate(306,-108)">
 			<title>Sheet.1280</title>
-			<desc>storage04</desc>
+			<desc>compute04</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage04</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute04</text>		</g>
 		<g id="shape1281-442" transform="translate(396,-108)">
 			<title>Sheet.1281</title>
-			<desc>storage05</desc>
+			<desc>compute05</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage05</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute05</text>		</g>
 		<g id="shape1282-445" transform="translate(486,-108)">
 			<title>Sheet.1282</title>
-			<desc>storage06</desc>
+			<desc>compute06</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage06</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute06</text>		</g>
 		<g id="shape1283-448" transform="translate(576,-108)">
 			<title>Sheet.1283</title>
-			<desc>storage07</desc>
+			<desc>compute07</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage07</text>		</g>
+			<text x="17.12" y="603.73" class="st4">compute07</text>		</g>
 		<g id="shape1284-451" transform="translate(666,-108)">
 			<title>Sheet.1284</title>
-			<desc>storage08</desc>
+			<desc>compute08</desc>
 			<rect x="0" y="588.261" width="90" height="23.739" class="st1"/>
-			<text x="20.62" y="603.73" class="st4">storage08</text>		</g>
-		<g id="shape1285-454" transform="translate(36,-336.261)">
+			<text x="17.12" y="603.73" class="st4">compute08</text>		</g>
+		<g id="shape1285-454" transform="translate(18,-336.261)">
 			<title>Sheet.1285</title>
-			<desc>leaf01</desc>
-			<rect x="0" y="588.261" width="45" height="23.739" class="st1"/>
-			<text x="7.35" y="603.73" class="st4">leaf01</text>		</g>
-		<g id="shape1286-457" transform="translate(132.75,-336.261)">
-			<title>Sheet.1286</title>
-			<desc>leaf02</desc>
-			<rect x="0" y="588.261" width="45" height="23.739" class="st1"/>
-			<text x="7.35" y="603.73" class="st4">leaf02</text>		</g>
-		<g id="shape1287-460" transform="translate(297,-336.261)">
-			<title>Sheet.1287</title>
-			<desc>leaf03</desc>
-			<rect x="0" y="588.261" width="45" height="23.739" class="st1"/>
-			<text x="7.35" y="603.73" class="st4">leaf03</text>		</g>
-		<g id="shape1288-463" transform="translate(391.5,-336.261)">
-			<title>Sheet.1288</title>
-			<desc>leaf04</desc>
-			<rect x="0" y="588.261" width="45" height="23.739" class="st1"/>
-			<text x="7.35" y="603.73" class="st4">leaf04</text>		</g>
-		<g id="shape1289-466" transform="translate(562.5,-336.261)">
-			<title>Sheet.1289</title>
-			<desc>leaf05</desc>
-			<rect x="0" y="588.261" width="45" height="23.739" class="st1"/>
-			<text x="7.35" y="603.73" class="st4">leaf05</text>		</g>
-		<g id="shape1290-469" transform="translate(711,-336.261)">
-			<title>Sheet.1290</title>
-			<desc>leaf06</desc>
-			<rect x="0" y="588.261" width="45" height="23.739" class="st1"/>
-			<text x="7.35" y="603.73" class="st4">leaf06</text>		</g>
+			<desc>gpu-leaf01</desc>
+			<rect x="0" y="588.261" width="63" height="23.739" class="st1"/>
+			<text x="5.38" y="603.73" class="st4">gpu-leaf01</text>		</g>
+		<g id="shape1291-457" transform="translate(121.5,-336.261)">
+			<title>Sheet.1291</title>
+			<desc>gpu-leaf02</desc>
+			<rect x="0" y="588.261" width="63" height="23.739" class="st1"/>
+			<text x="5.38" y="603.73" class="st4">gpu-leaf02</text>		</g>
+		<g id="shape1292-460" transform="translate(288,-336.261)">
+			<title>Sheet.1292</title>
+			<desc>gpu-leaf03</desc>
+			<rect x="0" y="588.261" width="63" height="23.739" class="st1"/>
+			<text x="5.38" y="603.73" class="st4">gpu-leaf03</text>		</g>
+		<g id="shape1293-463" transform="translate(391.5,-336.261)">
+			<title>Sheet.1293</title>
+			<desc>gpu-leaf04</desc>
+			<rect x="0" y="588.261" width="63" height="23.739" class="st1"/>
+			<text x="5.38" y="603.73" class="st4">gpu-leaf04</text>		</g>
+		<g id="shape1294-466" transform="translate(544.5,-336.261)">
+			<title>Sheet.1294</title>
+			<desc>stg-leaf01</desc>
+			<rect x="0" y="588.261" width="63" height="23.739" class="st1"/>
+			<text x="7.33" y="603.73" class="st4">stg-leaf01</text>		</g>
+		<g id="shape1295-469" transform="translate(711,-336.261)">
+			<title>Sheet.1295</title>
+			<desc>stg-leaf02</desc>
+			<rect x="0" y="588.261" width="63" height="23.739" class="st1"/>
+			<text x="7.33" y="603.73" class="st4">stg-leaf02</text>		</g>
 	</g>
 </svg>
