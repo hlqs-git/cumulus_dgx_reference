@@ -5,12 +5,12 @@
   tasks:
   - name: Restore interfaces
     copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces dest=/etc/network/interfaces
-
   - name: Restore daemons
     copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/daemons dest=/etc/frr/daemons
-
   - name: Restore frr
     copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/frr.conf dest=/etc/frr/frr.conf
+  - name: Reboot to apply changes
+    reboot:
 
 - hosts: host
   become: true
@@ -18,3 +18,5 @@
   tasks:
   - name: Restore interfaces
     copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces dest=/etc/network/interfaces
+  - name: Reboot to apply changes
+    reboot:

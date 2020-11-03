@@ -1,6 +1,10 @@
 ---
-- hosts: host
+- hosts: compute
   become: yes
   roles:
-    - { role: servers, tags: ['servers'] }
-    - { role: backup, tags: ['backup'] }
+    - compute
+
+- hosts: storage
+  become: yes
+  roles:
+    - storage

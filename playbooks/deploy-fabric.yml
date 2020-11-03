@@ -1,7 +1,0 @@
----
-- hosts: spine leaf
-  become: yes
-  roles:
-    - { role: hostname, tags: ['hostname'] }
-    - { role: interfaces, tags: ['interfaces'] }
-    - { role: backup, tags: ['backup'] }

@@ -1,6 +1,10 @@
-[spine]
+[gpu_spine]
 
-[leaf]
+[gpu_leaf]
+
+[stg_leaf]
+
+[gpu_stg_leaf]
 gpu-stg-leaf01
 gpu-stg-leaf02
 
@@ -13,8 +17,10 @@ storage01
 storage02
 
 [cumulus:children]
-spine
-leaf
+gpu_spine
+gpu_leaf
+stg_leaf
+gpu_stg_leaf
 
 [cumulus:vars]
 ansible_ssh_user=cumulus

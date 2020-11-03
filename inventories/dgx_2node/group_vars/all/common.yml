@@ -1,5 +1,10 @@
 ---
 fabric_name: dgx_2node
-mlag_sysmac_prefix: 44:38:39:BE:EF
-ptm:
-  topology: "../inventories/{{ fabric_name }}/topology.dot"
+compute_vlan: 11
+storage_vlan_a: 21
+storage_vlan_b: 22
+devices:
+  gpu-stg-leaf01:
+    clagd_backup_ip: 192.168.200.22
+  gpu-stg-leaf02:
+    clagd_backup_ip: 192.168.200.21

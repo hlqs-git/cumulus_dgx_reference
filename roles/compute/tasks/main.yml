@@ -1,0 +1,26 @@
+---
+- name: Set time zone
+  timezone:
+    name: "{{ ntp.timezone }}"
+
+- name: Add bonding module
+  modprobe:
+    name: bonding
+    state: present
+
+- name: Add lldp package
+  apt:
+    name: lldpd
+    state: present
+
+- name: Copy lldp configuration
+  copy:
+    src: portidsubtype.conf
+    dest: /etc/lldpd.d/portidsubtype.conf
+  notify: restart lldpd
+
+- name: Push interfaces config to servers
+  template:
+    src: interfaces.j2
+    dest: /etc/network/interfaces
+  notify: reload interfaces

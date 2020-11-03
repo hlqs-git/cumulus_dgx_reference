@@ -1,8 +1,4 @@
 ---
-backup:
-  path: "../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}"
-  files:
-    - "/etc/network/interfaces"
 dns:
   domain: cumulusnetworks.com
   search_domain:
@@ -12,6 +8,13 @@ dns:
       - "1.1.1.1"
       - "8.8.8.8"
     vrf: mgmt
+ntp:
+  timezone: America/New_York
+  server_ips:
+    - 0.cumulusnetworks.pool.ntp.org
+    - 1.cumulusnetworks.pool.ntp.org
+    - 2.cumulusnetworks.pool.ntp.org
+    - 3.cumulusnetworks.pool.ntp.org
 ssh:
   motd: |
     #########################################################
@@ -21,3 +24,6 @@ ssh:
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
     Authorized Users Only!
     !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+syslog:
+  servers:
+    - 192.168.200.1
