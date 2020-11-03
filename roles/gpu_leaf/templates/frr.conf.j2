@@ -1,6 +1,6 @@
 {% set fabric_ports = [] %}
 {% for i in range(1, compute_port_count) %}
-{% do fabric_ports.append("swp" + {{ 16 + i }}) %}
+{% do fabric_ports.append(swp{{ 16 + i }}) %}
 {% endfor %}
 
 frr defaults datacenter
