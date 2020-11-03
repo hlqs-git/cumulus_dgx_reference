@@ -1,0 +1,6 @@
+---
+- hosts: host
+  become: yes
+  roles:
+    - { role: servers, tags: ['servers'] }
+    - { role: backup, tags: ['backup'] }

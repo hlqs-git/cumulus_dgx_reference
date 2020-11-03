@@ -4,10 +4,13 @@ graph dgx4node {
   "oob-mgmt-switch"  [function="oob-switch" mgmt_ip="192.168.200.2" version="4.2.1" ]
   "netq-ts"   [function="host" mgmt_ip="192.168.200.250" cpu="4" memory="8192" os="netq-ts-cloud-3.1.0" vagrant_user="cumulus" config="helper_scripts/netq_server_config.sh"]
 
+  "spine01" [function="spine" version="4.2.1" mgmt_ip="192.168.200.11"]
+  "spine02" [function="spine" version="4.2.1" mgmt_ip="192.168.200.12"]
+
   "leaf01" [function="leaf" version="4.2.1" mgmt_ip="192.168.200.21"]
   "leaf02" [function="leaf" version="4.2.1" mgmt_ip="192.168.200.22"]
-  "leaf03" [function="leaf" version="4.2.1" mgmt_ip="192.168.200.23"]
-  "leaf04" [function="leaf" version="4.2.1" mgmt_ip="192.168.200.24"]
+  "leaf05" [function="leaf" version="4.2.1" mgmt_ip="192.168.200.23"]
+  "leaf06" [function="leaf" version="4.2.1" mgmt_ip="192.168.200.24"]
 
   "compute01" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.31"]
   "compute02" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.32"]
@@ -53,57 +56,57 @@ graph dgx4node {
   "leaf02":"swp15" -- "compute04":"eth6"
   "leaf02":"swp16" -- "compute04":"eth8"
 
-  # leaf compute interconnect
-  "leaf01":"swp17" -- "leaf02":"swp17"
-  "leaf01":"swp18" -- "leaf02":"swp18"
-  "leaf01":"swp19" -- "leaf02":"swp19"
-  "leaf01":"swp20" -- "leaf02":"swp20"
-  "leaf01":"swp21" -- "leaf02":"swp21"
-  "leaf01":"swp22" -- "leaf02":"swp22"
-  "leaf01":"swp23" -- "leaf02":"swp23"
-  "leaf01":"swp24" -- "leaf02":"swp24"
-  "leaf01":"swp25" -- "leaf02":"swp25"
-  "leaf01":"swp26" -- "leaf02":"swp26"
-  "leaf01":"swp27" -- "leaf02":"swp27"
-  "leaf01":"swp28" -- "leaf02":"swp28"
-  "leaf01":"swp29" -- "leaf02":"swp29"
-  "leaf01":"swp30" -- "leaf02":"swp30"
-  "leaf01":"swp31" -- "leaf02":"swp31"
-  "leaf01":"swp32" -- "leaf02":"swp32"
+  # spine leaf connections
+  "spine01":"swp1" -- "leaf01":"swp17"
+  "spine01":"swp2" -- "leaf02":"swp17"
+  "spine02":"swp1" -- "leaf01":"swp18"
+  "spine02":"swp2" -- "leaf02":"swp18"
+  "spine01":"swp3" -- "leaf01":"swp19"
+  "spine01":"swp4" -- "leaf02":"swp19"
+  "spine02":"swp3" -- "leaf01":"swp20"
+  "spine02":"swp4" -- "leaf02":"swp20"
+  "spine01":"swp5" -- "leaf01":"swp21"
+  "spine01":"swp6" -- "leaf02":"swp21"
+  "spine02":"swp5" -- "leaf01":"swp22"
+  "spine02":"swp6" -- "leaf02":"swp22"
+  "spine01":"swp7" -- "leaf01":"swp23"
+  "spine01":"swp8" -- "leaf02":"swp23"
+  "spine02":"swp7" -- "leaf01":"swp24"
+  "spine02":"swp8" -- "leaf02":"swp24"
 
-  # leaf03 dgx storage connections
-  "leaf03":"swp1" -- "compute01":"eth9"
-  "leaf03":"swp2" -- "compute02":"eth9"
-  "leaf03":"swp3" -- "compute03":"eth9"
-  "leaf03":"swp4" -- "compute04":"eth9"
-  "leaf03":"swp5" -- "compute01":"eth11"
-  "leaf03":"swp6" -- "compute02":"eth11"
-  "leaf03":"swp7" -- "compute03":"eth11"
-  "leaf03":"swp8" -- "compute04":"eth11"
+  # leaf05 dgx storage connections
+  "leaf05":"swp1" -- "compute01":"eth9"
+  "leaf05":"swp2" -- "compute02":"eth9"
+  "leaf05":"swp3" -- "compute03":"eth9"
+  "leaf05":"swp4" -- "compute04":"eth9"
+  "leaf05":"swp5" -- "compute01":"eth11"
+  "leaf05":"swp6" -- "compute02":"eth11"
+  "leaf05":"swp7" -- "compute03":"eth11"
+  "leaf05":"swp8" -- "compute04":"eth11"
 
-  # leaf03 storage connections
-  "leaf03":"swp17" -- "storage01":"eth1"
-  "leaf03":"swp18" -- "storage02":"eth1"
+  # leaf05 storage connections
+  "leaf05":"swp17" -- "storage01":"eth1"
+  "leaf05":"swp18" -- "storage02":"eth1"
 
-  # leaf04 dgx storage connections
-  "leaf04":"swp1" -- "compute01":"eth10"
-  "leaf04":"swp2" -- "compute02":"eth10"
-  "leaf04":"swp3" -- "compute03":"eth10"
-  "leaf04":"swp4" -- "compute04":"eth10"
-  "leaf04":"swp5" -- "compute01":"eth12"
-  "leaf04":"swp6" -- "compute02":"eth12"
-  "leaf04":"swp7" -- "compute03":"eth12"
-  "leaf04":"swp8" -- "compute04":"eth12"
+  # leaf06 dgx storage connections
+  "leaf06":"swp1" -- "compute01":"eth10"
+  "leaf06":"swp2" -- "compute02":"eth10"
+  "leaf06":"swp3" -- "compute03":"eth10"
+  "leaf06":"swp4" -- "compute04":"eth10"
+  "leaf06":"swp5" -- "compute01":"eth12"
+  "leaf06":"swp6" -- "compute02":"eth12"
+  "leaf06":"swp7" -- "compute03":"eth12"
+  "leaf06":"swp8" -- "compute04":"eth12"
 
-  # leaf04 storage connections
-  "leaf04":"swp17" -- "storage01":"eth2"
-  "leaf04":"swp18" -- "storage02":"eth2"
+  # leaf06 storage connections
+  "leaf06":"swp17" -- "storage01":"eth2"
+  "leaf06":"swp18" -- "storage02":"eth2"
 
   # leaf storage interconnect
-  "leaf03":"swp29" -- "leaf04":"swp29"
-  "leaf03":"swp30" -- "leaf04":"swp30"
-  "leaf03":"swp31" -- "leaf04":"swp31"
-  "leaf03":"swp32" -- "leaf04":"swp32"
+  "leaf05":"swp29" -- "leaf06":"swp29"
+  "leaf05":"swp30" -- "leaf06":"swp30"
+  "leaf05":"swp31" -- "leaf06":"swp31"
+  "leaf05":"swp32" -- "leaf06":"swp32"
 
   "oob-mgmt-server":"eth0" -- "dummy":"outbound"
   "netq-ts":"eth1" -- "dummy":"outbound-netq-ts"
@@ -116,6 +119,6 @@ graph dgx4node {
   "storage02":"eth0" -- "oob-mgmt-switch":"swp7" [left_mac="44:38:39:00:01:07"]
   "leaf01":"eth0" -- "oob-mgmt-switch":"swp8" [left_mac="44:38:39:00:01:08"]
   "leaf02":"eth0" -- "oob-mgmt-switch":"swp9" [left_mac="44:38:39:00:01:09"]
-  "leaf03":"eth0" -- "oob-mgmt-switch":"swp10" [left_mac="44:38:39:00:01:0a"]
-  "leaf04":"eth0" -- "oob-mgmt-switch":"swp11" [left_mac="44:38:39:00:01:0b"]
+  "leaf05":"eth0" -- "oob-mgmt-switch":"swp10" [left_mac="44:38:39:00:01:0a"]
+  "leaf06":"eth0" -- "oob-mgmt-switch":"swp11" [left_mac="44:38:39:00:01:0b"]
 }

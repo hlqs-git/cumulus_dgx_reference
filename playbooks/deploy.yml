@@ -1,13 +1,3 @@
 ---
-- hosts: spine leaf
-  become: yes
-  roles:
-    - { role: hostname, tags: ['hostname'] }
-    - { role: interfaces, tags: ['interfaces'] }
-    - { role: backup, tags: ['backup'] }
-
-- hosts: host
-  become: yes
-  roles:
-    - { role: servers, tags: ['servers'] }
-    - { role: backup, tags: ['backup'] }
+- import_playbook: deploy-fabric.yml
+- import_playbook: deploy-host.yml
