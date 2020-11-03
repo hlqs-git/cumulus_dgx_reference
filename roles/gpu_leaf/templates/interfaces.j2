@@ -1,8 +1,9 @@
 {% set compute_ports = [] %}
 {% set fabric_ports = [] %}
-{% for i in range(1, compute_port_count) %}
-{% do compute_ports.append("swp" + {{ i }}) %}
-{% do fabric_ports.append("swp" + {{ 16 + i }}) %}
+{% for i in range(1, compute_node_count * 1) %}
+{% set f = 16 + i %}
+{% do compute_ports.append( "swp" + i|string ) %}
+{% do fabric_ports.append( "swp" + f|string ) %}
 {% endfor %}
 
 auto lo
