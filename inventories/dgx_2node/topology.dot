@@ -73,10 +73,10 @@ graph dgx2node {
   "oob-mgmt-server":"eth0" -- "dummy":"outbound"
   "netq-ts":"eth1" -- "dummy":"outbound-netq-ts"
   "oob-mgmt-server":"eth1" -- "oob-mgmt-switch":"swp1"
-  "compute01":"eth0" -- "oob-mgmt-switch":"swp2" [left_mac="44:38:39:00:01:7e"]
-  "compute02":"eth0" -- "oob-mgmt-switch":"swp3" [left_mac="44:38:39:00:01:6e"]
-  "storage01":"eth0" -- "oob-mgmt-switch":"swp4" [left_mac="44:38:39:00:01:90"]
-  "storage02":"eth0" -- "oob-mgmt-switch":"swp5" [left_mac="44:38:39:00:01:6a"]
-  "gpu-stg-leaf01":"eth0" -- "oob-mgmt-switch":"swp6" [left_mac="44:38:39:00:01:7a"]
-  "gpu-stg-leaf02":"eth0" -- "oob-mgmt-switch":"swp7" [left_mac="44:38:39:00:01:78"]
+  "compute01":"eth0" -- "oob-mgmt-switch":"swp2"
+  "compute02":"eth0" -- "oob-mgmt-switch":"swp3"
+  "storage01":"eth0" -- "oob-mgmt-switch":"swp4"
+  "storage02":"eth0" -- "oob-mgmt-switch":"swp5"
+  "gpu-stg-leaf01":"eth0" -- "oob-mgmt-switch":"swp6"
+  "gpu-stg-leaf02":"eth0" -- "oob-mgmt-switch":"swp7"
 }

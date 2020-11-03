@@ -111,14 +111,16 @@ graph dgx4node {
   "oob-mgmt-server":"eth0" -- "dummy":"outbound"
   "netq-ts":"eth1" -- "dummy":"outbound-netq-ts"
   "oob-mgmt-server":"eth1" -- "oob-mgmt-switch":"swp1"
-  "compute01":"eth0" -- "oob-mgmt-switch":"swp2" [left_mac="44:38:39:00:01:02"]
-  "compute02":"eth0" -- "oob-mgmt-switch":"swp3" [left_mac="44:38:39:00:01:03"]
-  "compute03":"eth0" -- "oob-mgmt-switch":"swp4" [left_mac="44:38:39:00:01:04"]
-  "compute04":"eth0" -- "oob-mgmt-switch":"swp5" [left_mac="44:38:39:00:01:05"]
-  "storage01":"eth0" -- "oob-mgmt-switch":"swp6" [left_mac="44:38:39:00:01:06"]
-  "storage02":"eth0" -- "oob-mgmt-switch":"swp7" [left_mac="44:38:39:00:01:07"]
-  "gpu-leaf01":"eth0" -- "oob-mgmt-switch":"swp8" [left_mac="44:38:39:00:01:08"]
-  "gpu-leaf02":"eth0" -- "oob-mgmt-switch":"swp9" [left_mac="44:38:39:00:01:09"]
-  "stg-leaf01":"eth0" -- "oob-mgmt-switch":"swp10" [left_mac="44:38:39:00:01:0a"]
-  "stg-leaf02":"eth0" -- "oob-mgmt-switch":"swp11" [left_mac="44:38:39:00:01:0b"]
+  "compute01":"eth0" -- "oob-mgmt-switch":"swp2"
+  "compute02":"eth0" -- "oob-mgmt-switch":"swp3"
+  "compute03":"eth0" -- "oob-mgmt-switch":"swp4"
+  "compute04":"eth0" -- "oob-mgmt-switch":"swp5"
+  "storage01":"eth0" -- "oob-mgmt-switch":"swp6"
+  "storage02":"eth0" -- "oob-mgmt-switch":"swp7"
+  "gpu-spine01":"eth0" -- "oob-mgmt-switch":"swp8"
+  "gpu-spine02":"eth0" -- "oob-mgmt-switch":"swp9"
+  "gpu-leaf01":"eth0" -- "oob-mgmt-switch":"swp10"
+  "gpu-leaf02":"eth0" -- "oob-mgmt-switch":"swp11"
+  "stg-leaf01":"eth0" -- "oob-mgmt-switch":"swp12"
+  "stg-leaf02":"eth0" -- "oob-mgmt-switch":"swp13"
 }
