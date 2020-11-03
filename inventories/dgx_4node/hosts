@@ -1,12 +1,12 @@
 [spine]
-spine01
-spine02
+gpu-spine01
+gpu-spine02
 
 [leaf]
-leaf01
-leaf02
-leaf05
-leaf06
+gpu-leaf01
+gpu-leaf02
+stg-leaf01
+stg-leaf02
 
 [compute]
 compute01

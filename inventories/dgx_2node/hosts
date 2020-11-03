@@ -1,8 +1,8 @@
 [spine]
 
 [leaf]
-leaf01
-leaf02
+gpu-stg-leaf01
+gpu-stg-leaf02
 
 [compute]
 compute01
