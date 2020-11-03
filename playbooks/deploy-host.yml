@@ -3,8 +3,10 @@
   become: yes
   roles:
     - compute
+    - backup
 
 - hosts: storage
   become: yes
   roles:
     - storage
+    - backup

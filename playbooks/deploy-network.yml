@@ -1,24 +1,26 @@
 ---
 - hosts: gpu_spine
   become: yes
-  tasks:
-    - debug: msg="{{ inventory_hostname }} is a gpu_spine"
+  roles:
+    - gpu_spine
+    - backup
 
 - hosts: gpu_leaf
   become: yes
-  tasks:
-    - debug: msg="{{ inventory_hostname }} is a gpu_leaf"
+  roles:
+    - gpu_leaf
+    - backup
 
 
 - hosts: stg_leaf
   become: yes
-  tasks:
-    - debug: msg="{{ inventory_hostname }} is a stg_leaf"
+  roles:
+    - stg_leaf
+    - backup
 
 
 - hosts: gpu_stg_leaf
   become: yes
   roles:
     - gpu_stg_leaf
-  tasks:
-    - debug: msg="{{ inventory_hostname }} is a gpu_stg_leaf"
+    - backup
