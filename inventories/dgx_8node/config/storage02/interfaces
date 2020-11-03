@@ -3,7 +3,6 @@ iface lo inet loopback
 
 auto eth0
 iface eth0 inet dhcp
-    post-up sysctl -w net.ipv6.conf.eth0.accept_ra=2
 
 auto eth1
 iface eth1
@@ -22,5 +21,3 @@ iface uplink
     bond-mode 802.3ad
     bond-miimon 100
     bond-min-links 1
-
-source /etc/network/interfaces.d/*.cfg

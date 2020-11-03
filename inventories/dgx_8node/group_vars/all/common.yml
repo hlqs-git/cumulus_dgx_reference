@@ -5,6 +5,6 @@ storage_vlan_a: 21
 storage_vlan_b: 22
 devices:
   stg-leaf01:
-    clagd_backup_ip: 192.168.200.22
+    clagd_backup_ip: 192.168.200.26
   stg-leaf02:
-    clagd_backup_ip: 192.168.200.21
+    clagd_backup_ip: 192.168.200.25

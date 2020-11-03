@@ -1,6 +1,8 @@
 [gpu_spine]
 gpu-spine01
 gpu-spine02
+gpu-spine03
+gpu-spine04
 
 [gpu_leaf]
 gpu-leaf01

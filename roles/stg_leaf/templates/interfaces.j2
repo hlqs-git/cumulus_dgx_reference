@@ -91,7 +91,7 @@ iface swp32
 
 auto bridge
 iface bridge
-    bridge-vids {{ storage_vlan_a } {{ storage_vlan_b }}}
+    bridge-vids {{ storage_vlan_a }} {{ storage_vlan_b }}
     bridge-ports compute01_1 compute01_2 compute02_1 compute02_2 compute03_1 compute03_2 compute04_1 compute04_2 compute05_1 compute05_2 compute06_1 compute06_2 compute07_1 compute07_2 compute08_1 compute08_2 peerlink storage01 storage02
     bridge-vlan-aware yes
 
