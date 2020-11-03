@@ -8,3 +8,4 @@ devices:
     clagd_backup_ip: 192.168.200.26
   stg-leaf02:
     clagd_backup_ip: 192.168.200.25
+compute_node_count: 8

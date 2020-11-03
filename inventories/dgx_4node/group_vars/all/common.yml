@@ -1,10 +1,21 @@
 ---
 fabric_name: dgx_4node
-compute_vlan: 11
-storage_vlan_a: 21
-storage_vlan_b: 22
+storage_a:
+  vlan: 21
+  subnet: 10.0.21.0/24
+storage_b: 
+  vlan: 22
+  subnet: 10.0.22.0/24
 devices:
+  gpu-leaf01:
+    compute:
+      vlan: 11
+      subnet: 10.0.11.0/24
+  gpu-leaf02:
+    compute:
+      vlan: 12
+      subnet: 10.0.12.0/24
   stg-leaf01:
-    clagd_backup_ip: 192.168.200.22
+    clagd_backup_ip: 192.168.200.24
   stg-leaf02:
-    clagd_backup_ip: 192.168.200.21
+    clagd_backup_ip: 192.168.200.23

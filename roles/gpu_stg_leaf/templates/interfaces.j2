@@ -13,35 +13,35 @@ iface eth0 inet dhcp
 
 auto swp1
 iface swp1
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp2
 iface swp2
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp3
 iface swp3
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp4
 iface swp4
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp5
 iface swp5
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp6
 iface swp6
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp7
 iface swp7
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp8
 iface swp8
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto swp11
 iface swp11
@@ -100,42 +100,42 @@ iface swp32
 auto bridge
 iface bridge
     bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 compute_isl peerlink compute01_1 compute01_2 compute02_1 compute02_2 storage01 storage02
-    bridge-vids {{ compute_vlan }} {{ storage_vlan_a }} {{ storage_vlan_b }}
+    bridge-vids {{ devices[inventory_hostname]['compute'].vlan }} {{ storage_a.vlan }} {{ storage_b.vlan }}
     bridge-vlan-aware yes
 
 auto compute01_1
 iface compute01_1
     bond-slaves swp11
-    bridge-access {{ storage_vlan_a }}
+    bridge-access {{ storage_a.vlan }}
     clag-id 11
 
 auto compute01_2
 iface compute01_2
     bond-slaves swp13
-    bridge-access {{ storage_vlan_b }}
+    bridge-access {{ storage_b.vlan }}
     clag-id 13
 
 auto compute02_1
 iface compute02_1
     bond-slaves swp12
-    bridge-access {{ storage_vlan_a }}
+    bridge-access {{ storage_a.vlan }}
     clag-id 12
 
 auto compute02_2
 iface compute02_2
     bond-slaves swp14
-    bridge-access {{ storage_vlan_b }}
+    bridge-access {{ storage_b.vlan }}
     clag-id 14
 
 auto compute_isl
 iface compute_isl
     bond-slaves swp25 swp26 swp27 swp28 swp29 swp30 swp31 swp32
-    bridge-access {{ compute_vlan }}
+    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 
 auto peerlink
 iface peerlink
     bond-slaves swp19 swp20 swp21 swp22
-    bridge-vids {{ storage_vlan_a }} {{ storage_vlan_b }}
+    bridge-vids {{ storage_a.vlan }} {{ storage_b.vlan }}
 
 auto peerlink.4094
 iface peerlink.4094
@@ -147,12 +147,12 @@ iface peerlink.4094
 auto storage01
 iface storage01
     bond-slaves swp15
-    bridge-access {{ storage_vlan_a }}
+    bridge-access {{ storage_a.vlan }}
     clag-id 15
 
 auto storage02
 iface storage02
     bond-slaves swp16
-    bridge-access {{ storage_vlan_b }}
+    bridge-access {{ storage_b.vlan }}
     clag-id 16
 

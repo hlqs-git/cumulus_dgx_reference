@@ -14,20 +14,10 @@ iface eth2
     link-speed 1000
     link-duplex full
 
-{% if inventory_hostname == 'storage01' %}
 auto uplink
 iface uplink
-    address 10.0.{{ storage_vlan_a }}.251/24
+    address {{ uplink.address }}
     bond-slaves eth1 eth2
     bond-mode 802.3ad
     bond-miimon 100
     bond-min-links 1
-{% else %}
-auto uplink
-iface uplink
-    address 10.0.{{ storage_vlan_b }}.252/24
-    bond-slaves eth1 eth2
-    bond-mode 802.3ad
-    bond-miimon 100
-    bond-min-links 1
-{% endif %}
