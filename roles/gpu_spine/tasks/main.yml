@@ -1,0 +1,34 @@
+---
+- name: Ensure systemwide MTU
+  copy:
+    content: |
+      {
+       "address": {"defaults": { "mtu": "9216" },
+                   "iface_defaults": {"eth0": {"mtu": "1500"}}
+                  }
+      }
+    dest: /etc/network/ifupdown2/policy.d/mtu.json
+  notify: apply interface changes
+
+- name: Configure interfaces
+  template:
+    src: interfaces.j2
+    dest: /etc/network/interfaces
+    validate: ifup -a -s -i %s
+  notify: apply interface changes
+
+- meta: flush_handlers
+
+- name: Configure FRR daemons
+  copy:
+    src: daemons
+    dest: /etc/frr/daemons
+  notify: restart frr
+
+- name: Configure FRR
+  template:
+    src: frr.conf.j2
+    dest: /etc/frr/frr.conf
+  notify: reload frr
+
+- meta: flush_handlers

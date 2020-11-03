@@ -1,0 +1,14 @@
+---
+- name: apply interface changes
+  become: true
+  shell: ifreload -a
+- name: restart frr
+  become: true
+  service:
+    name: frr
+    state: restarted
+- name: reload frr
+  become: true
+  service:
+    name: frr
+    state: reloaded

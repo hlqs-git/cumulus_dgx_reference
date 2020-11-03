@@ -36,6 +36,11 @@ auto eth8
 iface eth8
   address 10.0.11.28/24
 
+auto eth9
+iface eth9
+    link-speed 1000
+    link-duplex full
+
 auto eth10
 iface eth10
     link-speed 1000

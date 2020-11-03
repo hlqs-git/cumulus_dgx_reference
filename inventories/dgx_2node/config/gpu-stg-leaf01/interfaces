@@ -2,6 +2,15 @@ auto lo
 iface lo inet loopback
     address 10.10.10.1/32
 
+auto mgmt
+iface mgmt
+    vrf-table auto
+    address 127.0.0.1/8
+
+auto eth0
+iface eth0 inet dhcp
+    vrf mgmt
+
 auto swp1
 iface swp1
     bridge-access 11
@@ -122,15 +131,6 @@ auto compute_isl
 iface compute_isl
     bond-slaves swp25 swp26 swp27 swp28 swp29 swp30 swp31 swp32
     bridge-access 11
-
-auto mgmt
-iface mgmt
-    vrf-table auto
-    address 127.0.0.1/8
-
-auto eth0
-iface eth0 inet dhcp
-    vrf mgmt
 
 auto peerlink
 iface peerlink

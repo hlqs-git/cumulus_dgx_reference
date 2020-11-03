@@ -1,4 +1,10 @@
 ---
 fabric_name: dgx_8node
-bgp_asn_prefix: 651
-mlag_sysmac_prefix: 44:38:39:BE:EF
+compute_vlan: 11
+storage_vlan_a: 21
+storage_vlan_b: 22
+devices:
+  stg-leaf01:
+    clagd_backup_ip: 192.168.200.22
+  stg-leaf02:
+    clagd_backup_ip: 192.168.200.21

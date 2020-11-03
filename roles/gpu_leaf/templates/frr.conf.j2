@@ -1,0 +1,27 @@
+frr defaults datacenter
+hostname {{ inventory_hostname }}
+log syslog informational
+service integrated-vtysh-config
+line vty
+
+router bgp 6500{{ inventory_hostname[-1] }}
+ bgp router-id 10.0.0.{{ inventory_hostname[-1] }}
+ neighbor swp17 interface remote-as external
+ neighbor swp18 interface remote-as external
+ neighbor swp19 interface remote-as external
+ neighbor swp20 interface remote-as external
+ neighbor swp21 interface remote-as external
+ neighbor swp22 interface remote-as external
+ neighbor swp23 interface remote-as external
+ neighbor swp24 interface remote-as external
+ neighbor swp25 interface remote-as external
+ neighbor swp26 interface remote-as external
+ neighbor swp27 interface remote-as external
+ neighbor swp28 interface remote-as external
+ neighbor swp29 interface remote-as external
+ neighbor swp30 interface remote-as external
+ neighbor swp31 interface remote-as external
+ neighbor swp32 interface remote-as external
+ address-family ipv4 unicast
+   redistribute connected
+ exit-address-family
