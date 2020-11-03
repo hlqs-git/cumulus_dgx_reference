@@ -4,7 +4,7 @@
 ## Configurations
 
 ### gpu-stg-leaf01
-[/etc/network/interfaces](config/leaf01/interfaces)
+[/etc/network/interfaces](config/gpu-stg-leaf01/interfaces)
 
 ### gpu-stg-leaf02
-[/etc/network/interfaces](config/leaf02/interfaces)
+[/etc/network/interfaces](config/gpu-stg-leaf02/interfaces)
