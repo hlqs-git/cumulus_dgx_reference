@@ -1,5 +1,5 @@
 ---
-- hosts: leaf spine
+- hosts: cumulus
   become: true
   gather_facts: false
   tasks:

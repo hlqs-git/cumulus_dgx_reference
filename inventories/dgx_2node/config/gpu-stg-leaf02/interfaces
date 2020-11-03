@@ -1,5 +1,6 @@
 auto lo
 iface lo inet loopback
+    address 10.10.10.2/32
 
 auto swp1
 iface swp1
@@ -89,36 +90,36 @@ iface swp32
 
 auto bridge
 iface bridge
-    bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 compute-isl peerlink compute01-1 compute02-1 compute01-2 compute02-2 storage01 storage02
-    bridge-vids 11 21-22
+    bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 compute_isl peerlink compute01_1 compute01_2 compute02_1 compute02_2 storage01 storage02
+    bridge-vids 11 21 22
     bridge-vlan-aware yes
 
-auto compute01-1
-iface compute01-1
+auto compute01_1
+iface compute01_1
     bond-slaves swp11
     bridge-access 21
     clag-id 11
 
-auto compute01-2
-iface compute01-2
+auto compute01_2
+iface compute01_2
     bond-slaves swp13
     bridge-access 22
     clag-id 13
 
-auto compute02-1
-iface compute02-1
+auto compute02_1
+iface compute02_1
     bond-slaves swp12
     bridge-access 21
     clag-id 12
 
-auto compute02-2
-iface compute02-2
+auto compute02_2
+iface compute02_2
     bond-slaves swp14
     bridge-access 22
     clag-id 14
 
-auto compute-isl
-iface compute-isl
+auto compute_isl
+iface compute_isl
     bond-slaves swp25 swp26 swp27 swp28 swp29 swp30 swp31 swp32
     bridge-access 11
 
@@ -130,20 +131,18 @@ iface mgmt
 auto eth0
 iface eth0 inet dhcp
     vrf mgmt
-    post-up sysctl -w net.ipv6.conf.eth0.accept_ra=2
-
-source /etc/network/interfaces.d/*.cfg
 
 auto peerlink
 iface peerlink
     bond-slaves swp19 swp20 swp21 swp22
+    bridge-vids 21 22
 
 auto peerlink.4094
 iface peerlink.4094
     clagd-backup-ip 192.168.200.21 vrf mgmt
     clagd-peer-ip linklocal
     clagd-priority 2000
-    clagd-sys-mac 44:38:39:ff:00:00
+    clagd-sys-mac 44:38:39:be:ef:00
 
 auto storage01
 iface storage01

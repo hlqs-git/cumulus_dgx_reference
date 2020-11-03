@@ -13,7 +13,7 @@
 - name: Fetch config from remote devices and save to the config directory
   fetch:
     src: "{{ item }}"
-    dest: '{{ backup.path|default( "../inventories/" + fabric_name + "/config/" + inventory_hostname ) }}{{ item }}'
+    dest: '{{ backup.path|default( "../inventories/" + fabric_name + "/config/" + inventory_hostname ) }}/'
     fail_on_missing: False
     flat: True
   loop: '{{ backup.files|default( [ "/etc/network/interfaces", "/etc/frr/frr.conf", "/etc/frr/daemons" ] ) }}'
