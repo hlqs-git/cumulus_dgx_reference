@@ -1,9 +1,3 @@
-{% set fabric_ports = [] %}
-{% for i in range(1, compute_node_count * 2) %}
-{% set f = 16 + i %}
-{% do fabric_ports.append( "swp" + f|string ) %}
-{% endfor %}
-
 frr defaults datacenter
 hostname {{ inventory_hostname }}
 log syslog informational
@@ -12,8 +6,8 @@ line vty
 
 router bgp 6500{{ inventory_hostname[-1] }}
  bgp router-id 10.0.0.{{ inventory_hostname[-1] }}
-{% for port in fabric_ports %}
- neighbor {{ port }} interface remote-as external
+{% for port in range(17, 33) %}
+ neighbor swp{{ port }} interface remote-as external
 {% endfor %}
  address-family ipv4 unicast
    redistribute connected

@@ -11,26 +11,7 @@ auto eth0
 iface eth0 inet dhcp
     vrf mgmt
 
-auto swp1
-iface swp1
-
-auto swp2
-iface swp2
-
-auto swp3
-iface swp3
-
-auto swp4
-iface swp4
-
-auto swp5
-iface swp5
-
-auto swp6
-iface swp6
-
-auto swp7
-iface swp7
-
-auto swp8
-iface swp8
+{% for port in range(1, 17) %}
+auto swp{{ port }}
+iface swp{{ port }}
+{% endfor %}

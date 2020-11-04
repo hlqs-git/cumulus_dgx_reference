@@ -3,39 +3,38 @@ iface lo inet loopback
 
 auto eth0
 iface eth0 inet dhcp
-    post-up sysctl -w net.ipv6.conf.eth0.accept_ra=2
 
 auto eth1
 iface eth1
-    address 10.0.10.21/24
+  address 10.0.11.21/24
 
 auto eth2
 iface eth2
-    address 10.0.10.22/24
+  address 10.0.12.22/24
 
 auto eth3
 iface eth3
-    address 10.0.10.23/24
+  address 10.0.11.23/24
 
 auto eth4
 iface eth4
-    address 10.0.10.24/24
+  address 10.0.12.24/24
 
 auto eth5
 iface eth5
-    address 10.0.10.25/24
+  address 10.0.11.25/24
 
 auto eth6
 iface eth6
-    address 10.0.10.26/24
+  address 10.0.12.26/24
 
 auto eth7
 iface eth7
-    address 10.0.10.27/24
+  address 10.0.11.27/24
 
 auto eth8
 iface eth8
-    address 10.0.10.28/24
+  address 10.0.12.28/24
 
 auto eth9
 iface eth9
@@ -72,5 +71,3 @@ iface uplink2
     bond-mode 802.3ad
     bond-miimon 100
     bond-min-links 1
-
-source /etc/network/interfaces.d/*.cfg

@@ -1,11 +1,3 @@
-{% set compute_ports = [] %}
-{% set fabric_ports = [] %}
-{% for i in range(1, compute_node_count * 1) %}
-{% set f = 16 + i %}
-{% do compute_ports.append( "swp" + i|string ) %}
-{% do fabric_ports.append( "swp" + f|string ) %}
-{% endfor %}
-
 auto lo
 iface lo inet loopback
     address 10.10.10.{{ inventory_hostname[-1] }}/32
@@ -19,20 +11,20 @@ auto eth0
 iface eth0 inet dhcp
     vrf mgmt
 
-{% for port in compute_ports %}
-auto {{ port }}
-iface {{ port }}
+{% for port in range(1, 17) %}
+auto swp{{ port }}
+iface swp{{ port }}
     bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
 {% endfor %}
 
-{% for port in fabric_ports %}
-auto {{ port }}
-iface {{ port }}
+{% for port in range(17, 33) %}
+auto swp{{ port }}
+iface swp{{ port }}
 {% endfor %}
 
 auto bridge
 iface bridge
-    bridge-ports {{ compute_ports|join(' ') }}
+    bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 swp9 swp10 swp11 swp12 swp13 swp14 swp15 swp16
     bridge-vids {{ devices[inventory_hostname]['compute'].vlan }}
     bridge-vlan-aware yes
 

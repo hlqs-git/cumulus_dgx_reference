@@ -6,14 +6,9 @@ line vty
 
 router bgp 65011
  bgp router-id 10.0.0.1{{ inventory_hostname[-1] }}
- neighbor swp1 interface remote-as external
- neighbor swp2 interface remote-as external
- neighbor swp3 interface remote-as external
- neighbor swp4 interface remote-as external
- neighbor swp5 interface remote-as external
- neighbor swp6 interface remote-as external
- neighbor swp7 interface remote-as external
- neighbor swp8 interface remote-as external
+{% for port in range(1, 17) %}
+ neighbor swp{{ port }} interface remote-as external
+{% endfor %}
  address-family ipv4 unicast
    redistribute connected
  exit-address-family
