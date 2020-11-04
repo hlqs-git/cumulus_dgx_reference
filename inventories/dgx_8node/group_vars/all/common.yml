@@ -1,11 +1,30 @@
 ---
 fabric_name: dgx_8node
-compute_vlan: 11
-storage_vlan_a: 21
-storage_vlan_b: 22
+compute_node_count: 8
+storage_a:
+  vlan: 21
+  subnet: 10.0.21.0/24
+storage_b: 
+  vlan: 22
+  subnet: 10.0.22.0/24
 devices:
+  gpu-leaf01:
+    compute:
+      vlan: 11
+      subnet: 10.0.11.0/24
+  gpu-leaf02:
+    compute:
+      vlan: 12
+      subnet: 10.0.12.0/24
+  gpu-leaf03:
+    compute:
+      vlan: 13
+      subnet: 10.0.13.0/24
+  gpu-leaf04:
+    compute:
+      vlan: 14
+      subnet: 10.0.14.0/24
   stg-leaf01:
     clagd_backup_ip: 192.168.200.26
   stg-leaf02:
     clagd_backup_ip: 192.168.200.25
-compute_node_count: 8

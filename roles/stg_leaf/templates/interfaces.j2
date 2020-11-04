@@ -49,8 +49,8 @@ iface compute0{{ i }}_1
 {% do compute_bonds.append( "compute0" + i|string + "_2" ) %}
 auto compute0{{ i }}_2
 iface compute0{{ i }}_2
-    bond-slaves swp{{ i + 4 }}
-    clag-id {{ i + 4 }}
+    bond-slaves swp{{ i + compute_node_count }}
+    clag-id {{ i + compute_node_count }}
     bridge-access {{ storage_b.vlan }}
 
 {% endfor -%}

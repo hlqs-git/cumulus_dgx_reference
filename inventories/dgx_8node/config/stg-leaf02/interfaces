@@ -1,3 +1,4 @@
+
 auto lo
 iface lo inet loopback
     address 10.10.10.22/32
@@ -65,6 +66,30 @@ iface swp17
 auto swp18
 iface swp18
 
+auto swp17
+iface swp17
+
+auto swp18
+iface swp18
+
+auto swp19
+iface swp19
+
+auto swp20
+iface swp20
+
+auto swp21
+iface swp21
+
+auto swp22
+iface swp22
+
+auto swp23
+iface swp23
+
+auto swp24
+iface swp24
+
 auto swp25
 iface swp25
 
@@ -88,12 +113,6 @@ iface swp31
 
 auto swp32
 iface swp32
-
-auto bridge
-iface bridge
-    bridge-vids 21 22
-    bridge-ports compute01_1 compute01_2 compute02_1 compute02_2 compute03_1 compute03_2 compute04_1 compute04_2 compute05_1 compute05_2 compute06_1 compute06_2 compute07_1 compute07_2 compute08_1 compute08_2 peerlink storage01 storage02
-    bridge-vlan-aware yes
 
 auto compute01_1
 iface compute01_1
@@ -190,6 +209,12 @@ iface compute08_2
     bond-slaves swp16
     clag-id 16
     bridge-access 22
+
+auto bridge
+iface bridge
+    bridge-vids 21 22
+    bridge-ports compute01_1 compute01_2 compute02_1 compute02_2 compute03_1 compute03_2 compute04_1 compute04_2 compute05_1 compute05_2 compute06_1 compute06_2 compute07_1 compute07_2 compute08_1 compute08_2 peerlink storage01 storage02
+    bridge-vlan-aware yes
 
 auto peerlink
 iface peerlink

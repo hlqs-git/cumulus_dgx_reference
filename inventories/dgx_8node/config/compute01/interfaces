@@ -10,15 +10,15 @@ iface eth1
 
 auto eth2
 iface eth2
-  address 10.0.11.12/24
+  address 10.0.12.12/24
 
 auto eth3
 iface eth3
-  address 10.0.11.13/24
+  address 10.0.13.13/24
 
 auto eth4
 iface eth4
-  address 10.0.11.14/24
+  address 10.0.14.14/24
 
 auto eth5
 iface eth5
@@ -26,15 +26,15 @@ iface eth5
 
 auto eth6
 iface eth6
-  address 10.0.11.16/24
+  address 10.0.12.16/24
 
 auto eth7
 iface eth7
-  address 10.0.11.17/24
+  address 10.0.13.17/24
 
 auto eth8
 iface eth8
-  address 10.0.11.18/24
+  address 10.0.14.18/24
 
 auto eth9
 iface eth9
