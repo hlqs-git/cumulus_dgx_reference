@@ -16,4 +16,4 @@
     dest: '{{ backup.path|default( "../inventories/" + fabric_name + "/config/" + inventory_hostname ) }}/'
     fail_on_missing: False
     flat: True
-  loop: '{{ backup.files|default( [ "/etc/network/interfaces", "/etc/frr/frr.conf", "/etc/frr/daemons" ] ) }}'
+  loop: '{{ backup.files|default( [ "/etc/network/interfaces", "/etc/frr/frr.conf", "/etc/frr/daemons", "/etc/cumulus/datapath/traffic.conf", "/usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf" ] ) }}'

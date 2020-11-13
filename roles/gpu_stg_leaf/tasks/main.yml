@@ -17,4 +17,16 @@
     validate: ifup -a -s -i %s
   notify: apply interface changes
 
+- name: Configure ROCE (traffic.conf)
+  copy:
+    src: traffic.conf
+    dest: /etc/cumulus/datapath/traffic.conf
+  notify: restart switchd
+
+- name: Configure ROCE (datapath.conf)
+  copy:
+    src: datapath.conf
+    dest: /usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf
+  notify: restart switchd
+
 - meta: flush_handlers
