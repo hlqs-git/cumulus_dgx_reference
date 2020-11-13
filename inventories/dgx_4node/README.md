@@ -6,29 +6,29 @@
 ### gpu-spine01
 [/etc/network/interfaces](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/interfaces)  
 [/etc/frr/frr.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/frr.conf)  
-[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/daemons)
-[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/traffic.conf)
+[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/daemons)  
+[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/traffic.conf)  
 [/usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine01/datapath.conf)
 
 ### gpu-spine02
 [/etc/network/interfaces](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/interfaces)  
 [/etc/frr/frr.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/frr.conf)  
-[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/daemons)
-[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/traffic.conf)
+[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/daemons)  
+[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/traffic.conf)  
 [/usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-spine02/datapath.conf)
 
 ### gpu-leaf01
 [/etc/network/interfaces](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/interfaces)  
 [/etc/frr/frr.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/frr.conf)  
-[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/daemons)
-[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/traffic.conf)
+[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/daemons)  
+[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/traffic.conf)  
 [/usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf01/datapath.conf)
 
 ### gpu-leaf02
 [/etc/network/interfaces](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/interfaces)  
 [/etc/frr/frr.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/frr.conf)  
-[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/daemons)
-[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/traffic.conf)
+[/etc/frr/daemons](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/daemons)  
+[/etc/cumulus/datapath/traffic.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/traffic.conf)  
 [/usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_4node/config/gpu-leaf02/datapath.conf)
 
 ### stg-leaf01
