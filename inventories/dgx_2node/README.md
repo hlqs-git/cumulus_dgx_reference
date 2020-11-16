@@ -4,7 +4,7 @@
 ![topology](topology/topology.svg)
 
 ### Switch Cabling Map
-![switch cabling mapping](topology/cabling.png)
+![cabling map](topology/cabling.png)
 
 <!-- AIR:tour -->
 ### Configurations

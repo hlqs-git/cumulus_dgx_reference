@@ -3,8 +3,9 @@
 ### Topology
 ![topology](topology/topology.svg)
 
-### Switch Cabling Map
-![switch cabling mapping](topology/cabling.png)
+### Cabling Map
+![spine cabling map](topology/cabling_spine.png)
+![leaf cabling map](topology/cabling_leaf.png)
 
 <!-- AIR:tour -->
 ### Configurations
