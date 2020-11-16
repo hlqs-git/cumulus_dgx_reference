@@ -4,8 +4,9 @@
 ![topology](topology/topology.svg)
 
 ### Cabling Map
-![spine cabling map](topology/cabling_spine.png)
-![leaf cabling map](topology/cabling_leaf.png)
+![compute spine cabling map](topology/cabling_compute_spine.png)
+![compute leaf cabling map](topology/cabling_compute_leaf.png)
+![storage cabling map](topology/cabling_storage.png)
 
 <!-- AIR:tour -->
 ### Configurations
