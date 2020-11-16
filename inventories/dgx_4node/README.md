@@ -1,5 +1,5 @@
 ## DGX 4 Node Topology
-![topology](topology.svg)
+![topology](topology/topology.svg)
 <!-- AIR:tour -->
 ## Configurations
 
