@@ -1,16 +1,17 @@
 ## DGX 8 Node Topology
-
 ### Topology
 ![topology](topology/topology.svg)
 
 ### Cabling Map
+#### Compute
 ![compute spine cabling map](topology/cabling_compute_spine.png)
 ![compute leaf cabling map](topology/cabling_compute_leaf.png)
+
+#### Storage
 ![storage cabling map](topology/cabling_storage.png)
 
 <!-- AIR:tour -->
 ### Configurations
-
 #### gpu-spine01
 [/etc/network/interfaces](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_8node/config/gpu-spine01/interfaces)  
 [/etc/frr/frr.conf](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/-/raw/master/inventories/dgx_8node/config/gpu-spine01/frr.conf)  
