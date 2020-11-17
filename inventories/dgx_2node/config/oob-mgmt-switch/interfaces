@@ -1,0 +1,13 @@
+# The loopback network interface
+auto lo
+iface lo inet loopback
+
+auto bridge
+iface bridge
+    bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7
+    bridge-vlan-aware yes
+
+auto vlan1
+iface vlan1 inet dhcp
+    vlan-id 1
+    vlan-raw-device bridge
