@@ -11,7 +11,7 @@
 The following repository provides reference configurations for Cumulus Linux to be used for compute and storage networks for AI workloads on [NVIDIA DGX systems](https://www.nvidia.com/en-us/data-center/dgx-systems/).
 
 - [NVIDIA Cumulus Linux Reference Configurations for DGX Pods](#NVIDIA-cumulus-linux-reference-configurations-for-dgx-pods)
-  - [Topologies](#topolgies)
+  - [Topologies](#topologies)
   - [References](#references)
 
 ## Topologies
