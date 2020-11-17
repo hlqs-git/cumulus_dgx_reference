@@ -6,4 +6,4 @@
     state: restarted
 - name: apply interface changes
   become: true
-  shell: ifreload -a
+  command: ifreload -a

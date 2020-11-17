@@ -1,0 +1,14 @@
+---
+stages:
+  - setup
+
+lint:
+  stage: setup
+  image:
+    name: cytopia/ansible-lint:latest
+    entrypoint: ["/bin/sh", "-c"]
+  before_script:
+    - pip3 install yamllint
+  script:
+    - yamllint ./ -c .gitlab-ci/yamllint-rules
+    - ansible-lint -c .gitlab-ci/ansible-lint-rules -v

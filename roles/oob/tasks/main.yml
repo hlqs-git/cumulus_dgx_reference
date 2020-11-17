@@ -4,6 +4,9 @@
     src: interfaces
     dest: /etc/network/interfaces
     validate: ifup -a -s -i %s
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
   notify: apply interface changes
 
 - meta: flush_handlers

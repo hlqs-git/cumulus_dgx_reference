@@ -1,5 +1,7 @@
 # NVIDIA Cumulus Linux Reference Configurations for DGX Pods
 
+[![production](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/badges/production/pipeline.svg?key_text=production&key_width=75)](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/pipelines?page=1&scope=all&ref=production)
+[![development](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/badges/development/pipeline.svg?key_text=development&key_width=85)](https://gitlab.com/cumulus-consulting/goldenturtle/cumulus_dgx_reference/pipelines?page=1&scope=all&ref=development)
 [![License](https://img.shields.io/badge/License-Apache%202.0-83389B.svg)](https://opensource.org/licenses/Apache-2.0)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
 [![Slack Status](https://img.shields.io/badge/Slack-3400+-F1446F)](https://slack.cumulusnetworks.com)

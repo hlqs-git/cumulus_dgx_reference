@@ -4,11 +4,26 @@
   gather_facts: false
   tasks:
   - name: Restore interfaces
-    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces dest=/etc/network/interfaces
+    copy:
+      src: ../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces
+      dest: /etc/network/interfaces
+      mode: '0644'
+      owner: 'root'
+      group: 'root'
   - name: Restore daemons
-    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/daemons dest=/etc/frr/daemons
+    copy:
+      src: ../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/daemons
+      dest: /etc/frr/daemons
+      mode: '0640'
+      owner: 'frr'
+      group: 'frr'
   - name: Restore frr
-    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/frr.conf dest=/etc/frr/frr.conf
+    copy:
+      src: ../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/frr.conf
+      dest: /etc/frr/frr.conf
+      mode: '0640'
+      owner: 'frr'
+      group: 'frr'
   - name: Reboot to apply changes
     reboot:
 
@@ -17,6 +32,11 @@
   gather_facts: false
   tasks:
   - name: Restore interfaces
-    copy: src=../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces dest=/etc/network/interfaces
+    copy:
+      src: ../inventories/{{ fabric_name }}/config/{{ inventory_hostname }}/interfaces
+      dest: /etc/network/interfaces
+      mode: '0644'
+      owner: 'root'
+      group: 'root'
   - name: Reboot to apply changes
     reboot:

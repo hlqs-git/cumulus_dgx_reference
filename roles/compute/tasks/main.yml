@@ -17,10 +17,16 @@
   copy:
     src: portidsubtype.conf
     dest: /etc/lldpd.d/portidsubtype.conf
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
   notify: restart lldpd
 
 - name: Push interfaces config to servers
   template:
     src: interfaces.j2
     dest: /etc/network/interfaces
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
   notify: reload interfaces

@@ -8,6 +8,9 @@
                   }
       }
     dest: /etc/network/ifupdown2/policy.d/mtu.json
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
   notify: apply interface changes
 
 - name: Configure interfaces
@@ -15,6 +18,9 @@
     src: interfaces.j2
     dest: /etc/network/interfaces
     validate: ifup -a -s -i %s
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
   notify: apply interface changes
 
 - meta: flush_handlers
