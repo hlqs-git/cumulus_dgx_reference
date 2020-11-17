@@ -13,4 +13,7 @@ The following repository provides reference configurations for Cumulus Linux to 
 ## Topologies
 [DGX 2 Node Topology](inventories/dgx_2node/)  
 [DGX 4 Node Topology](inventories/dgx_4node/)  
-[DGX 8 Node Topology](inventories/dgx_8node/)  
+[DGX 8 Node Topology](inventories/dgx_8node/)
+
+## References
+[Bill of Materials](https://docs.google.com/spreadsheets/d/1v3W2wq8TeIcrs1ipd9wk111Quak2tdct4n6xNVU3RDQ/edit?usp=sharing)
