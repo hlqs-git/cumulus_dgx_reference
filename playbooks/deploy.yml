@@ -1,3 +1,4 @@
 ---
+- import_playbook: deploy-oob.yml
 - import_playbook: deploy-network.yml
 - import_playbook: deploy-host.yml

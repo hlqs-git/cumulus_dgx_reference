@@ -1,0 +1,6 @@
+---
+- hosts: oob
+  become: yes
+  roles:
+    - oob
+    - backup

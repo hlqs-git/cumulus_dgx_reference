@@ -1,3 +1,6 @@
+[oob]
+oob-mgmt-switch
+
 [gpu_spine]
 
 [gpu_leaf]

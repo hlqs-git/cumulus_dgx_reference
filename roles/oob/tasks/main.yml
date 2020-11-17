@@ -1,0 +1,9 @@
+---
+- name: Configure interfaces
+  copy:
+    src: interfaces
+    dest: /etc/network/interfaces
+    validate: ifup -a -s -i %s
+  notify: apply interface changes
+
+- meta: flush_handlers
