@@ -1,4 +1,4 @@
-# Cumulus Linux Reference Configurations for DGX Pods
+# NVIDIA Cumulus Linux Reference Configurations for DGX Pods
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-83389B.svg)](https://opensource.org/licenses/Apache-2.0)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](http://makeapullrequest.com)
@@ -9,6 +9,10 @@
 <img src="https://gitlab.com/cumulus-consulting/goldenturtle/cldemo2/-/raw/master/documentation/images/cumulus-logo.svg" height="150" title="Cumulus Networks" align="right" /> 
 
 The following repository provides reference configurations for Cumulus Linux to be used for compute and storage networks for AI workloads on [NVIDIA DGX systems](https://www.nvidia.com/en-us/data-center/dgx-systems/).
+
+- [NVIDIA Cumulus Linux Reference Configurations for DGX Pods](#NVIDIA-cumulus-linux-reference-configurations-for-dgx-pods)
+  - [Topologies](#topolgies)
+  - [References](#references)
 
 ## Topologies
 [DGX 2 Node Topology](inventories/dgx_2node/)  
