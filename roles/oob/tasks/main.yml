@@ -1,7 +1,12 @@
 ---
+- name: Capture swp interface list
+  shell: ip addr show | grep swp | cut -d' ' -f2 | cut -d':' -f1 | tr '\n' ' '
+  register: interfaces
+  changed_when: false
+
 - name: Configure interfaces
-  copy:
-    src: interfaces
+  template:
+    src: interfaces.j2
     dest: /etc/network/interfaces
     validate: ifup -a -s -i %s
     mode: '0644'
