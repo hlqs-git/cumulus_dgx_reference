@@ -1,4 +1,4 @@
-## DGX 2 Node Topology
+## DGX 2 Node Collapsed Topology
 ### Topology
 ![topology](topology/topology.svg)
 

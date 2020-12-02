@@ -17,10 +17,10 @@ The following repository provides reference configurations for Cumulus Linux to 
   - [References](#references)
 
 ## Topologies
-[NCCL Ring 2 Node Topology](inventories/dgx_2node/)
-[NCCL Ring 4 Node Topology](inventories/dgx_4node/)
-[NCCL Ring 8 Node Topology](inventories/dgx_8node/)
-[Collapsed 2 Node Topology](inventories/dgx_2node_collapsed/)
+[NCCL Ring 2 Node Topology](inventories/dgx_2node/)  
+[NCCL Ring 4 Node Topology](inventories/dgx_4node/)  
+[NCCL Ring 8 Node Topology](inventories/dgx_8node/)  
+[Collapsed 2 Node Topology](inventories/dgx_2node_collapsed/)  
 [CLOS 8 Node Topology](inventories/dgx_8node_clos/)
 
 ## References
