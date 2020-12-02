@@ -1,26 +1,30 @@
 ---
-- hosts: gpu_spine
+- hosts: compute_leaf
   become: yes
   roles:
-    - gpu_spine
+    - compute_leaf
     - backup
 
-- hosts: gpu_leaf
+- hosts: storage_leaf
   become: yes
   roles:
-    - gpu_leaf
+    - storage_leaf
     - backup
 
-
-- hosts: stg_leaf
+- hosts: clos_spine
   become: yes
   roles:
-    - stg_leaf
+    - clos_spine
     - backup
 
-
-- hosts: gpu_stg_leaf
+- hosts: clos_leaf
   become: yes
   roles:
-    - gpu_stg_leaf
+    - clos_leaf
+    - backup
+
+- hosts: collapsed_leaf
+  become: yes
+  roles:
+    - collapsed_leaf
     - backup

@@ -1,6 +1,12 @@
 [oob]
 oob-mgmt-switch
 
+[compute_leaf]
+
+[storage_leaf]
+stg-leaf01
+stg-leaf02
+
 [clos_spine]
 gpu-spine01
 gpu-spine02
@@ -12,10 +18,6 @@ gpu-leaf01
 gpu-leaf02
 gpu-leaf03
 gpu-leaf04
-
-[storage_leaf]
-stg-leaf01
-stg-leaf02
 
 [collapsed_leaf]
 

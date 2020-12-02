@@ -1,15 +1,19 @@
 [oob]
 oob-mgmt-switch
 
+[compute_leaf]
+gpu-leaf01
+gpu-leaf02
+
+[storage_leaf]
+stg-leaf01
+stg-leaf02
+
 [clos_spine]
 
 [clos_leaf]
 
-[storage_leaf]
-
 [collapsed_leaf]
-gpu-stg-leaf01
-gpu-stg-leaf02
 
 [compute]
 compute01
@@ -20,9 +24,10 @@ storage01
 storage02
 
 [cumulus:children]
+compute_leaf
+storage_leaf
 clos_spine
 clos_leaf
-storage_leaf
 collapsed_leaf
 
 [cumulus:vars]
