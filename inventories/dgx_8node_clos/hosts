@@ -1,23 +1,23 @@
 [oob]
 oob-mgmt-switch
 
-[gpu_spine]
+[clos_spine]
 gpu-spine01
 gpu-spine02
 gpu-spine03
 gpu-spine04
 
-[gpu_leaf]
+[clos_leaf]
 gpu-leaf01
 gpu-leaf02
 gpu-leaf03
 gpu-leaf04
 
-[stg_leaf]
+[storage_leaf]
 stg-leaf01
 stg-leaf02
 
-[gpu_stg_leaf]
+[collapsed_leaf]
 
 [compute]
 compute01
@@ -34,10 +34,10 @@ storage01
 storage02
 
 [cumulus:children]
-gpu_spine
-gpu_leaf
-stg_leaf
-gpu_stg_leaf
+clos_spine
+clos_leaf
+storage_leaf
+collapsed_leaf
 
 [cumulus:vars]
 ansible_ssh_user=cumulus
