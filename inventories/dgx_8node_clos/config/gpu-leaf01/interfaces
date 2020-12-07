@@ -60,6 +60,39 @@ iface swp15
 iface swp16
         bridge-access 15
     
+auto swp17
+iface swp17
+auto swp18
+iface swp18
+auto swp19
+iface swp19
+auto swp20
+iface swp20
+auto swp21
+iface swp21
+auto swp22
+iface swp22
+auto swp23
+iface swp23
+auto swp24
+iface swp24
+auto swp25
+iface swp25
+auto swp26
+iface swp26
+auto swp27
+iface swp27
+auto swp28
+iface swp28
+auto swp29
+iface swp29
+auto swp30
+iface swp30
+auto swp31
+iface swp31
+auto swp32
+iface swp32
+
 auto bridge
 iface bridge
     bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 swp9 swp10 swp11 swp12 swp13 swp14 swp15 swp16
