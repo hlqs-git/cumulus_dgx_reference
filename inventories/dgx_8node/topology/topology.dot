@@ -13,6 +13,10 @@ graph dgx4node {
   "compute02" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.32"]
   "compute03" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.33"]
   "compute04" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.34"]
+  "compute05" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.35"]
+  "compute06" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.36"]
+  "compute07" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.37"]
+  "compute08" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.38"]
 
   "storage01" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.41"]
   "storage02" [function="host" os="generic/ubuntu1804" config="helper_scripts/extra_server_config.sh" mgmt_ip="192.168.200.42"]
@@ -116,8 +120,8 @@ graph dgx4node {
   "stg-leaf01":"swp24" -- "storage02":"eth7"
 
   # stg-leaf01 1RU connections
-  "stg-lefa01":"swp25" -- "fake":"eth1"
-  "stg-lefa01":"swp26" -- "fake":"eth2"
+  "stg-leaf01":"swp25" -- "fake":"eth1"
+  "stg-leaf01":"swp26" -- "fake":"eth2"
 
   # stg-leaf01 uplink connections
   "stg-leaf01":"swp27" -- "fake":"eth3"
@@ -144,8 +148,8 @@ graph dgx4node {
   "stg-leaf02":"swp24" -- "storage02":"eth8"
 
   # stg-leaf02 1RU connections
-  "stg-lefa02":"swp25" -- "fake":"eth5"
-  "stg-lefa02":"swp26" -- "fake":"eth6"
+  "stg-leaf02":"swp25" -- "fake":"eth5"
+  "stg-leaf02":"swp26" -- "fake":"eth6"
 
   # stg-leaf02 uplink connections
   "stg-leaf02":"swp27" -- "fake":"eth7"
@@ -164,12 +168,14 @@ graph dgx4node {
   "compute02":"eth0" -- "oob-mgmt-switch":"swp3"
   "compute03":"eth0" -- "oob-mgmt-switch":"swp4"
   "compute04":"eth0" -- "oob-mgmt-switch":"swp5"
-  "storage01":"eth0" -- "oob-mgmt-switch":"swp6"
-  "storage02":"eth0" -- "oob-mgmt-switch":"swp7"
-  "gpu-spine01":"eth0" -- "oob-mgmt-switch":"swp8"
-  "gpu-spine02":"eth0" -- "oob-mgmt-switch":"swp9"
-  "gpu-leaf01":"eth0" -- "oob-mgmt-switch":"swp10"
-  "gpu-leaf02":"eth0" -- "oob-mgmt-switch":"swp11"
-  "stg-leaf01":"eth0" -- "oob-mgmt-switch":"swp12"
-  "stg-leaf02":"eth0" -- "oob-mgmt-switch":"swp13"
+  "compute05":"eth0" -- "oob-mgmt-switch":"swp6"
+  "compute06":"eth0" -- "oob-mgmt-switch":"swp7"
+  "compute07":"eth0" -- "oob-mgmt-switch":"swp8"
+  "compute08":"eth0" -- "oob-mgmt-switch":"swp9"
+  "storage01":"eth0" -- "oob-mgmt-switch":"swp10"
+  "storage02":"eth0" -- "oob-mgmt-switch":"swp11"
+  "gpu-leaf01":"eth0" -- "oob-mgmt-switch":"swp12"
+  "gpu-leaf02":"eth0" -- "oob-mgmt-switch":"swp13"
+  "stg-leaf01":"eth0" -- "oob-mgmt-switch":"swp14"
+  "stg-leaf02":"eth0" -- "oob-mgmt-switch":"swp15"
 }
