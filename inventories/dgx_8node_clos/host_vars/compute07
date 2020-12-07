@@ -1,28 +1,20 @@
 eth1: 
-  address: "10.0.11.71/24"
-  gateway: "10.0.11.1"
+  address: "10.0.11.107/24"
 eth2: 
-  address: "10.0.12.72/24"
-  gateway: "10.0.12.1"
+  address: "10.0.12.107/24"
 eth3: 
-  address: "10.0.13.73/24"
-  gateway: "10.0.13.1"
+  address: "10.0.13.107/24"
 eth4: 
-  address: "10.0.14.74/24"
-  gateway: "10.0.14.1"
+  address: "10.0.14.107/24"
 eth5: 
-  address: "10.0.11.75/24"
-  gateway: "10.0.11.1"
+  address: "10.0.15.107/24"
 eth6: 
-  address: "10.0.12.76/24"
-  gateway: "10.0.12.1"
+  address: "10.0.16.107/24"
 eth7: 
-  address: "10.0.13.77/24"
-  gateway: "10.0.13.1"
+  address: "10.0.17.107/24"
 eth8: 
-  address: "10.0.14.78/24"
-  gateway: "10.0.14.1"
+  address: "10.0.18.107/24"
 uplink1:
-  address: "10.0.21.71/24"
+  address: "10.0.21.107/24"
 uplink2:
-  address: "10.0.22.71/24"
+  address: "10.0.22.107/24"

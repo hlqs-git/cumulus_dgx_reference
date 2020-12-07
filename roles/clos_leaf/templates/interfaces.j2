@@ -28,8 +28,10 @@ iface bridge
     bridge-vids {{ devices[inventory_hostname]['compute'].vlan }}
     bridge-vlan-aware yes
 
-auto vlan{{ devices[inventory_hostname]['compute'].vlan }}
-iface vlan{{ devices[inventory_hostname]['compute'].vlan }}
-    address {{ devices[inventory_hostname]['compute'].subnet|ipaddr('next_usable') }}/{{ devices[inventory_hostname]['compute'].subnet|ipaddr('prefix') }}
-    vlan-id {{ devices[inventory_hostname]['compute'].vlan }}
+{% for vlan in devices[inventory_hostname]['compute']['vlans'] %}
+auto vlan{{ devices[inventory_hostname]['compute']['vlans'][vlan].id }}
+iface vlan{{ devices[inventory_hostname]['compute']['vlans'][vlan].id }}
+    address {{ devices[inventory_hostname]['compute']['vlans'][vlan].subnet|ipaddr('next_usable') }}/{{ devices[inventory_hostname]['compute']['vlans'][vlan].subnet|ipaddr('prefix') }}
+    vlan-id {{ devices[inventory_hostname]['compute']['vlans'][vlan].id }}
     vlan-raw-device bridge
+{% endfor %}
