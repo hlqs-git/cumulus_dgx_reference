@@ -5,10 +5,10 @@
     - storage_leaf
     - backup
 
-- hosts: ring_leaf
+- hosts: compute_leaf
   become: yes
   roles:
-    - ring_leaf
+    - compute_leaf
     - backup
 
 - hosts: clos_spine
