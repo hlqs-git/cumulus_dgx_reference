@@ -11,25 +11,30 @@ auto eth0
 iface eth0 inet dhcp
     vrf mgmt
 
-{% for port in range(1, 17) %}
+{% for port in range(1, 33) %}
 auto swp{{ port }}
 iface swp{{ port }}
-    bridge-access {{ devices[inventory_hostname]['compute'].vlan }}
-{% endfor %}
-
-{% for port in range(17, 33) %}
-auto swp{{ port }}
-iface swp{{ port }}
+    {% if port | int is divisibleby 4 %}
+    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][3].id }}
+    {% elif port | int is divisibleby 3 %}
+    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][2].id }}
+    {% elif port | int is divisibleby 2 %}
+    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][1].id }}
+    {% else %}
+    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][0].id }}
+    {% endif %}
 {% endfor %}
 
 auto bridge
 iface bridge
     bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 swp9 swp10 swp11 swp12 swp13 swp14 swp15 swp16
-    bridge-vids {{ devices[inventory_hostname]['compute'].vlan }}
+    bridge-vids {{ devices[inventory_hostname]['compute']['vlans'][0].id }} {{ devices[inventory_hostname]['compute']['vlans'][1].id }} {{ devices[inventory_hostname]['compute']['vlans'][2].id }} {{ devices[inventory_hostname]['compute']['vlans'][3].id }}
     bridge-vlan-aware yes
 
-auto vlan{{ devices[inventory_hostname]['compute'].vlan }}
-iface vlan{{ devices[inventory_hostname]['compute'].vlan }}
-    address {{ devices[inventory_hostname]['compute'].subnet|ipaddr('next_usable') }}/{{ devices[inventory_hostname]['compute'].subnet|ipaddr('prefix') }}
-    vlan-id {{ devices[inventory_hostname]['compute'].vlan }}
+{% for vlan in devices[inventory_hostname]['compute']['vlans'] %}
+auto vlan{{ vlan.id }}
+iface vlan{{ vlan.id }}
+    address {{ vlan.subnet|ipaddr('next_usable') }}/{{ vlan.subnet|ipaddr('prefix') }}
+    vlan-id {{ vlan.id }}
     vlan-raw-device bridge
+{% endfor %}

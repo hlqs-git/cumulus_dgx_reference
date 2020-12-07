@@ -1,0 +1,20 @@
+eth1: 
+  address: "10.0.11.104/24"
+eth2: 
+  address: "10.0.12.104/24"
+eth3: 
+  address: "10.0.13.104/24"
+eth4: 
+  address: "10.0.14.104/24"
+eth5: 
+  address: "10.0.15.104/24"
+eth6: 
+  address: "10.0.16.104/24"
+eth7: 
+  address: "10.0.17.104/24"
+eth8: 
+  address: "10.0.18.104/24"
+uplink1:
+  address: "10.0.21.104/24"
+uplink2:
+  address: "10.0.22.104/24"
