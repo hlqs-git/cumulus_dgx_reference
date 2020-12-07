@@ -6,35 +6,35 @@ iface eth0 inet dhcp
 
 auto eth1
 iface eth1
-  address 10.0.11.71/24
+  address 10.0.11.107/24
 
 auto eth2
 iface eth2
-  address 10.0.12.72/24
+  address 10.0.12.107/24
 
 auto eth3
 iface eth3
-  address 10.0.13.73/24
+  address 10.0.13.107/24
 
 auto eth4
 iface eth4
-  address 10.0.14.74/24
+  address 10.0.14.107/24
 
 auto eth5
 iface eth5
-  address 10.0.11.75/24
+  address 10.0.15.107/24
 
 auto eth6
 iface eth6
-  address 10.0.12.76/24
+  address 10.0.16.107/24
 
 auto eth7
 iface eth7
-  address 10.0.13.77/24
+  address 10.0.17.107/24
 
 auto eth8
 iface eth8
-  address 10.0.14.78/24
+  address 10.0.18.107/24
 
 auto eth9
 iface eth9
@@ -58,7 +58,7 @@ iface eth12
 
 auto uplink1
 iface uplink1
-    address 10.0.21.71/24
+    address 10.0.21.107/24
     bond-slaves eth9 eth10
     bond-mode 802.3ad
     bond-miimon 100
@@ -66,7 +66,7 @@ iface uplink1
 
 auto uplink2
 iface uplink2
-    address 10.0.22.71/24
+    address 10.0.22.107/24
     bond-slaves eth11 eth12
     bond-mode 802.3ad
     bond-miimon 100

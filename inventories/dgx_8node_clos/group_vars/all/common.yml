@@ -1,5 +1,5 @@
 ---
-fabric_name: dgx_8node
+fabric_name: dgx_8node_clos
 compute_node_count: 8
 storage_a:
   vlan: 21
