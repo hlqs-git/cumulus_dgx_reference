@@ -1,0 +1,144 @@
+
+auto lo
+iface lo inet loopback
+    address 10.10.10.22/32
+
+auto mgmt
+iface mgmt
+    vrf-table auto
+    address 127.0.0.1/8
+
+auto eth0
+iface eth0 inet dhcp
+    vrf mgmt
+
+auto swp1
+iface swp1
+
+auto swp2
+iface swp2
+
+auto swp3
+iface swp3
+
+auto swp4
+iface swp4
+
+auto swp5
+iface swp5
+
+auto swp6
+iface swp6
+
+auto swp7
+iface swp7
+
+auto swp8
+iface swp8
+
+auto swp17
+iface swp17
+
+auto swp18
+iface swp18
+
+auto swp25
+iface swp25
+
+auto swp26
+iface swp26
+
+auto swp27
+iface swp27
+
+auto swp28
+iface swp28
+
+auto swp29
+iface swp29
+
+auto swp30
+iface swp30
+
+auto swp31
+iface swp31
+
+auto swp32
+iface swp32
+
+auto compute01_1
+iface compute01_1
+    bond-slaves swp1
+    clag-id 1
+    bridge-access 21
+
+auto compute01_2
+iface compute01_2
+    bond-slaves swp5
+    clag-id 5
+    bridge-access 22
+
+auto compute02_1
+iface compute02_1
+    bond-slaves swp2
+    clag-id 2
+    bridge-access 21
+
+auto compute02_2
+iface compute02_2
+    bond-slaves swp6
+    clag-id 6
+    bridge-access 22
+
+auto compute03_1
+iface compute03_1
+    bond-slaves swp3
+    clag-id 3
+    bridge-access 21
+
+auto compute03_2
+iface compute03_2
+    bond-slaves swp7
+    clag-id 7
+    bridge-access 22
+
+auto compute04_1
+iface compute04_1
+    bond-slaves swp4
+    clag-id 4
+    bridge-access 21
+
+auto compute04_2
+iface compute04_2
+    bond-slaves swp8
+    clag-id 8
+    bridge-access 22
+
+auto bridge
+iface bridge
+    bridge-vids 21 22
+    bridge-ports compute01_1 compute01_2 compute02_1 compute02_2 compute03_1 compute03_2 compute04_1 compute04_2 peerlink storage01 storage02
+    bridge-vlan-aware yes
+
+auto peerlink
+iface peerlink
+    bond-slaves swp25 swp26 swp27 swp28 swp29 swp30 swp31 swp32
+
+auto peerlink.4094
+iface peerlink.4094
+    clagd-backup-ip 192.168.200.23 vrf mgmt
+    clagd-peer-ip linklocal
+    clagd-priority 2000
+    clagd-sys-mac 44:38:39:be:ef:00
+
+auto storage01
+iface storage01
+    bond-slaves swp17
+    clag-id 17
+    bridge-access 21
+
+auto storage02
+iface storage02
+    bond-slaves swp18
+    clag-id 18
+    bridge-access 22

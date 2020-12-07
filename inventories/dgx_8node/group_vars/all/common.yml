@@ -1,6 +1,6 @@
 ---
 fabric_name: dgx_8node
-compute_node_count: 4
+compute_node_count: 8
 storage_a:
   vlan: 21
   subnet: 10.0.21.0/24
