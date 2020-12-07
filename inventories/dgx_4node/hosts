@@ -18,6 +18,8 @@ stg-leaf02
 [compute]
 compute01
 compute02
+compute03
+compoute04
 
 [storage]
 storage01
