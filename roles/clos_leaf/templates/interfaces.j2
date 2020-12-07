@@ -15,27 +15,22 @@ iface eth0 inet dhcp
 auto swp{{ port }}
 iface swp{{ port }}
     {% if port | int is divisibleby 2 %}
-    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][1].id }}
+    bridge-access {{ devices['gpu-leaf01']['compute']['vlans'][1].id }}
     {% else %}
-    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][0].id }}
+    bridge-access {{ devices['gpu-leaf01']['compute']['vlans'][0].id }}
     {% endif %}
-{% endfor %}
-
-{% for port in range(17, 33) %}
-auto swp{{ port }}
-iface swp{{ port }}
 {% endfor %}
 
 auto bridge
 iface bridge
     bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 swp9 swp10 swp11 swp12 swp13 swp14 swp15 swp16
-    bridge-vids {{ devices[inventory_hostname]['compute']['vlans'][0].id }} {{ devices[inventory_hostname]['compute']['vlans'][1].id }}
+    bridge-vids {{ devices['gpu-leaf01']['compute']['vlans'][0].id }} {{ devices['gpu-leaf01']['compute']['vlans'][1].id }}
     bridge-vlan-aware yes
 
-{% for vlan in devices[inventory_hostname]['compute']['vlans'] %}
-auto vlan{{ devices[inventory_hostname]['compute']['vlans'][vlan].id }}
-iface vlan{{ devices[inventory_hostname]['compute']['vlans'][vlan].id }}
-    address {{ devices[inventory_hostname]['compute']['vlans'][vlan].subnet|ipaddr('next_usable') }}/{{ devices[inventory_hostname]['compute']['vlans'][vlan].subnet|ipaddr('prefix') }}
-    vlan-id {{ devices[inventory_hostname]['compute']['vlans'][vlan].id }}
+{% for vlan in devices['gpu-leaf01']['compute']['vlans'] %}
+auto vlan{{ vlan.id }}
+iface vlan{{ vlan.id }}
+    address {{ vlan.subnet|ipaddr('next_usable') }}/{{ vlan.subnet|ipaddr('prefix') }}
+    vlan-id {{ vlan.id }}
     vlan-raw-device bridge
 {% endfor %}
