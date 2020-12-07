@@ -1,5 +1,5 @@
 ---
-fabric_name: dgx_2node
+fabric_name: dgx_2node_collapsed
 storage_a:
   vlan: 21
   subnet: 10.0.21.0/24
