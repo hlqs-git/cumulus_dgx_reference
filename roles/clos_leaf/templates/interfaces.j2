@@ -21,6 +21,11 @@ iface swp{{ port }}
     {% endif %}
 {% endfor %}
 
+{% for port in range(17, 33) %}
+auto swp{{ port }}
+iface swp{{port }}
+{% endfor %}
+
 auto bridge
 iface bridge
     bridge-ports swp1 swp2 swp3 swp4 swp5 swp6 swp7 swp8 swp9 swp10 swp11 swp12 swp13 swp14 swp15 swp16
