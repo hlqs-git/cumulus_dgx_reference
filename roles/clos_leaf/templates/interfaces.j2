@@ -14,7 +14,11 @@ iface eth0 inet dhcp
 {% for port in range(1, 17) %}
 auto swp{{ port }}
 iface swp{{ port }}
-    bridge-access {% cycle devices[inventory_hostname]['compute']['vlans'][0].id devices[inventory_hostname]['compute']['vlans'][1].id %}
+    {% if port | int is divisibleby 2 %}
+    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][1].id }}
+    {% else %}
+    bridge-access {{ devices[inventory_hostname]['compute']['vlans'][0].id }}
+    {% endif %}
 {% endfor %}
 
 {% for port in range(17, 33) %}
