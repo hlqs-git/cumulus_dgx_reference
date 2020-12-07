@@ -1,0 +1,66 @@
+---
+- name: Ensure systemwide MTU
+  copy:
+    content: |
+      {
+       "address": {"defaults": { "mtu": "9216" },
+                   "iface_defaults": {"eth0": {"mtu": "1500"}}
+                  }
+      }
+    dest: /etc/network/ifupdown2/policy.d/mtu.json
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
+  notify: apply interface changes
+
+- name: Configure interfaces
+  template:
+    src: interfaces.j2
+    dest: /etc/network/interfaces
+    validate: ifup -a -s -i %s
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
+  notify: apply interface changes
+
+- meta: flush_handlers
+
+- name: Configure FRR daemons
+  copy:
+    src: daemons
+    dest: /etc/frr/daemons
+    mode: '0640'
+    owner: 'frr'
+    group: 'frr'
+  notify: restart frr
+
+- name: Configure FRR
+  template:
+    src: frr.conf.j2
+    dest: /etc/frr/frr.conf
+    mode: '0640'
+    owner: 'frr'
+    group: 'frr'
+  notify: reload frr
+
+- meta: flush_handlers
+
+- name: Configure ROCE (traffic.conf)
+  copy:
+    src: traffic.conf
+    dest: /etc/cumulus/datapath/traffic.conf
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
+  notify: restart switchd
+
+- name: Configure ROCE (datapath.conf)
+  copy:
+    src: datapath.conf
+    dest: /usr/lib/python2.7/dist-packages/cumulus/__chip_config/mlx/datapath.conf
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
+  notify: restart switchd
+
+- meta: flush_handlers

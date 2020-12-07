@@ -1,14 +1,14 @@
 ---
-- hosts: compute_leaf
-  become: yes
-  roles:
-    - compute_leaf
-    - backup
-
 - hosts: storage_leaf
   become: yes
   roles:
     - storage_leaf
+    - backup
+
+- hosts: ring_leaf
+  become: yes
+  roles:
+    - ring_leaf
     - backup
 
 - hosts: clos_spine

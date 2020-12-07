@@ -1,0 +1,19 @@
+---
+- name: restart switchd
+  become: true
+  service:
+    name: switchd
+    state: restarted
+- name: apply interface changes
+  become: true
+  command: ifreload -a
+- name: restart frr
+  become: true
+  service:
+    name: frr
+    state: restarted
+- name: reload frr
+  become: true
+  service:
+    name: frr
+    state: reloaded
