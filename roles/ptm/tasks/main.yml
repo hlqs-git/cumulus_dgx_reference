@@ -1,0 +1,9 @@
+---
+- name: Configure PTM
+  copy:
+    src: "../inventories/{{ fabric_name }}/topology/topology.dot"
+    dest: /etc/ptm.d/topology.dot
+    mode: '0644'
+    owner: 'root'
+    group: 'root'
+  notify: restart ptmd

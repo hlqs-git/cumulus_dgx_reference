@@ -1,4 +1,9 @@
 ---
+- hosts: cumulus
+  become: yes
+  roles:
+    - ptm
+
 - hosts: storage_leaf
   become: yes
   roles:
