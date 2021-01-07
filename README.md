@@ -19,12 +19,12 @@ The following repository provides reference configurations for Cumulus Linux to 
 ## Topologies
 
 ### Official DGX POD Designs
-[NCCL Rail-Optimized 2 Node Topology](inventories/dgx_2node/)
-[NCCL Rail-Optimized 4 Node Topology](inventories/dgx_4node/)
+[NCCL Rail-Optimized 2 Node Topology](inventories/dgx_2node/)  
+[NCCL Rail-Optimized 4 Node Topology](inventories/dgx_4node/)  
 [NCCL Rail-Optimized 8 Node Topology](inventories/dgx_8node/)
 
 ### Experimental DGX Topologies - Not Official DGX POD
-[Collapsed 2 Node Topology](inventories/dgx_2node_collapsed/)
+[Collapsed 2 Node Topology](inventories/dgx_2node_collapsed/)  
 [CLOS 8 Node Topology](inventories/dgx_8node_clos/)
 
 ## References
